@@ -1,0 +1,466 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.69"/>
+  <id root="2.16.156.10011.1.1" extension="fd2cd619477745c39c16"/>
+  <code code="C0049" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>出院记录</title>
+  <effectiveTime value="20220610102503"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.12" extension="0276400"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="433***********0026"/>
+        <name>苏**</name>
+        <administrativeGenderCode code="2" displayName="女性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <age value="23" unit="岁"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20220503202813"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="1061"/>
+      <assignedPerson>
+        <name>吕柳</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <authenticator>
+    <time value="20220506090013"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0133        "/>
+      <code displayName="主任医师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>蒋丽瑶</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time value="20220506090013"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0587"/>
+      <code displayName="主治医师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>潘美平</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time value="20220506090013"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0587        "/>
+      <code displayName="住院医师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>潘美平</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <effectiveTime/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization>
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="47"/>
+                <name>47床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-6C18"/>
+                    <name>1-6C18房</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2201    "/>
+                        <name>妇产科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1002    "/>
+                            <name>妇产科一病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="11450-4" displayName="Problem list" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.148.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院情况"/>
+              <value xsi:type="ST">苏**，女，23岁，湖南省人，已婚，育2-0-1-2。2014年11月因“羊水过少”在本院行剖宫产术（具体不详），术后恢复可；2016年11月因“瘢痕子宫”在本院行第二次剖宫产术（具体不详），术后恢复可。因“停经8月余，B超发现“羊水偏少”1天。”入院。查体：腹部膨隆，肝脾触诊不满意。下腹部耻骨联合上两横指处可见一长约10cm的横形陈旧性手术瘢痕，无压痛。产科检查：骨盆测量24-26-19-9（cm)。宫高30cm，腹围108cm，胎儿体重估计3200克。胎动存，胎位LOA，胎心143次/分。宫缩偶有。阴道内诊：宫颈未容受,宫口未开，胎先露头，S=-2.0，胎膜未破。辅助检查：2022-04-30（本院）B超示：宫内单活胎、头位、晚孕（双顶径89mm，股骨长69mm）；羊水少（羊水指数66mm）；胎颈部“W”形压迹。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="11535-2" displayName="HOSPITAL DISCHARGE DX" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.092.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院日期时间"/>
+              <value xsi:type="TS" value="20220430000000"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断编码"/>
+              <value xsi:type="CD" code="Z35.900" displayName="高危妊娠监督" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.50.128.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="阳性辅助检查结果"/>
+              <value xsi:type="ST">2022-04-30（本院）尿常规：尿蛋白 +- ↑，尿胆原 1+ ↑，尿白细胞酯酶 3+ ↑，尿隐血 2+ ↑，红细胞 47.5/ul ↑，白细胞 353.9/ul ↑，上皮细胞 102.9/ul ↑；葡萄糖 4.93mmol/L。 2022-04-30（本院）B超示：宫内单活胎、头位、晚孕（双顶径89mm，股骨长69mm）；羊水少（羊水指数66mm）；胎颈部“W”形压迹。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="8648-8" displayName="Hospital Course" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.296.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="诊疗过程描述"/>
+              <value xsi:type="ST">入院后完善辅助检查：2022-04-30急诊血常规,检验报告：白细胞计数 10.22*10^9/L ↑，中性粒细胞百分比 76.3% ↑，嗜酸性粒细胞百分比 0.3% ↓，中性粒细胞绝对值 7.80*10^9/L ↑，血红蛋白 126g/L，血小板 167*10^9/L，血小板分布宽度 16.6fL ↑。急诊肾功能,急诊肝功能,急诊电解质,检验报告：急诊尿素 2.2mmol/L ↓。2022-04-30急诊新型冠状病毒抗体检测：新型冠状病毒抗体IgM 阴性，新型冠状病毒抗体IgG 阴性。急诊术前五项测定(发光)：均系阴性。急诊凝血功能检查,检验报告：均在正常范围。2022-04-30新型冠状病毒核酸检测(住院、陪护)：阴性。急诊血型鉴定(病房),检验报告：ABO血型 O型，Rh(D) 阳性 ↑，不规则抗体筛查 阴性。2022-05-01产科大生化(除电解质),检验报告：葡萄糖 3.55mmol/L ↓，尿素 2.09mmol/L ↓，总蛋白 51.3g/L ↓，白蛋白 27.2g/L ↓，白球比例 1.13 ↓，丙氨酸氨基转移酶 4U/L ↓，碱性磷酸酶 129U/L ↑，甘油三酯 2.43mmol/L ↑，低密度脂蛋白 3.38mmol/L ↑。乙肝三系定性测定：均系阴性。2022-05-02血常规,检验报告：白细胞计数 12.58*10^9/L ↑，中性粒细胞百分比 77.6% ↑，淋巴细胞百分比 15.9% ↓，嗜酸性粒细胞百分比 0.2% ↓，中性粒细胞绝对值 9.75*10^9/L ↑，单核细胞绝对值 0.77*10^9/L ↑，红细胞计数 3.07*10^12/L ↓，血红蛋白 97g/L ↓，红细胞压积 29.5% ↓，血小板 172*10^9/L。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="46209-3" codeSystem="2.16.840.1.113883.6.1" displayName="Provider Orders" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE08.50.047.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中药煎煮方法"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.136.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中药用药方法"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="11535-2" displayName="Discharge Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.193.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院情况"/>
+              <value xsi:type="ST">该产妇今术后第六天，未诉不适，如常饮食，二便无殊。查体：生命体征平稳。乳汁分泌足，无乳汁淤积。心肺听诊无殊。腹软，肝脾未及。下腹部手术切口愈合佳。子宫复旧好，宫底脐下四横指，无压痛。阴道恶露量少，色暗红，无异味。四肢活动好，双下肢无肿痛。产妇术后恢复良好，予以今日出院。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.017.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院日期时间"/>
+              <value xsi:type="TS" value="20220506105050"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断名称"/>
+              <value xsi:type="ST">新生儿脐带绕颈</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+                  <value xsi:type="CD" code="P02.501" displayName="新生儿脐带绕颈" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断名称"/>
+              <value xsi:type="ST">单一活产</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+                  <value xsi:type="CD" code="Z37.000" displayName="单一活产" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断名称"/>
+              <value xsi:type="ST">妊娠合并子宫瘢痕</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+                  <value xsi:type="CD" code="O34.201" displayName="妊娠合并子宫瘢痕" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断名称"/>
+              <value xsi:type="ST">经剖宫产术分娩</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+                  <value xsi:type="CD" code="O82.900" displayName="经剖宫产术分娩" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断名称"/>
+              <value xsi:type="ST">新生儿脐带绕颈</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+                  <value xsi:type="CD" code="P02.501" displayName="新生儿脐带绕颈" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断名称"/>
+              <value xsi:type="ST">高危妊娠监督</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+                  <value xsi:type="CD" code="Z35.900" displayName="高危妊娠监督" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断名称"/>
+              <value xsi:type="ST">产后贫血</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+                  <value xsi:type="CD" code="O99.001" displayName="产后贫血" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医病名名称">
+                <qualifier>
+                  <name displayName="中医病名名称"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">其他证候类术语</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医病名代码">
+                    <qualifier>
+                      <name displayName="中医病名代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医病名名称">
+                <qualifier>
+                  <name displayName="中医病名名称"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">其他证候类术语</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医病名代码">
+                    <qualifier>
+                      <name displayName="中医病名代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医病名名称">
+                <qualifier>
+                  <name displayName="中医病名名称"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">其他证候类术语</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医病名代码">
+                    <qualifier>
+                      <name displayName="中医病名代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医病名名称">
+                <qualifier>
+                  <name displayName="中医病名名称"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">其他证候类术语</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医病名代码">
+                    <qualifier>
+                      <name displayName="中医病名代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医证候名称">
+                <qualifier>
+                  <name displayName="中医症候名称"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">其他证候类术语</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医证候代码">
+                    <qualifier>
+                      <name displayName="中医症候代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医证候名称">
+                <qualifier>
+                  <name displayName="中医症候名称"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">其他证候类术语</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医证候代码">
+                    <qualifier>
+                      <name displayName="中医症候代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医证候名称">
+                <qualifier>
+                  <name displayName="中医症候名称"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">其他证候类术语</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医证候代码">
+                    <qualifier>
+                      <name displayName="中医症候代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医证候名称">
+                <qualifier>
+                  <name displayName="中医症候名称"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">其他证候类术语</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医证候代码">
+                    <qualifier>
+                      <name displayName="中医症候代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.01.117.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院时症状与体征"/>
+              <value xsi:type="ST">该产妇今术后第六天，未诉不适，如常饮食，二便无殊。查体：生命体征平稳。乳汁分泌足，无乳汁淤积。心肺听诊无殊。腹软，肝脾未及。下腹部手术切口愈合佳。子宫复旧好，宫底脐下四横指，无压痛。阴道恶露量少，色暗红，无异味。四肢活动好，双下肢无肿痛。产妇术后恢复良好，予以今日出院。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.287.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院医嘱"/>
+              <value xsi:type="ST">1.产后42天本院产科门诊复查； 2.注意休息，加强营养； 3.禁止盆浴及性生活42天，严格避孕2-3年； 4.阴道流血多于月经或一月未干净、腹痛、发热需复诊； 5.适当活动，警惕产褥期栓塞性疾病发生，如有异常及时相关科室就诊； 6.合理饮食及休息，如有异常随时就诊； 7.新生儿二天来院监测黄疸指数。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

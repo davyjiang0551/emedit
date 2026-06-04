@@ -1,0 +1,275 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.67"/>
+  <id root="2.16.156.10011.1.1" extension="29479c96c1c04eb6b364"/>
+  <code code="C0047" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>术前讨论</title>
+  <effectiveTime value="20220610102503"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.12" extension="0276400"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="433***********0026"/>
+        <name>苏**</name>
+        <administrativeGenderCode code="2" displayName="女性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <age value="23" unit="岁"/>
+      </patient>
+      <providerOrganization classCode="ORG" determinerCode="INSTANCE">
+        <asOrganizationPartOf classCode="PART">
+          <effectiveTime value="20220430144053"/>
+          <wholeOrganization>
+            <addr>会议室</addr>
+          </wholeOrganization>
+        </asOrganizationPartOf>
+      </providerOrganization>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20220430144510"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0587"/>
+      <assignedPerson>
+        <name>潘美平</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <authenticator>
+    <time value="20220430144516"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="NA"/>
+      <code displayName="手术者"/>
+      <assignedPerson>
+        <name>NA</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time value="20220430144516"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="NA"/>
+      <code displayName="麻醉医师"/>
+      <assignedPerson>
+        <name>NA</name>
+        <professionalTechnicalPosition>
+          <professionaltechnicalpositionCode code="4" displayName="师级/助理" codeSystem="2.16.156.10011.2.3.1.209" codeSystemName="专业技术职务类别代码表"/>
+        </professionalTechnicalPosition>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time value="20220430144516"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0587"/>
+      <code displayName="医师"/>
+      <assignedPerson>
+        <name>潘美平</name>
+        <professionalTechnicalPosition>
+          <professionaltechnicalpositionCode code="4" displayName="师级/助理" codeSystem="2.16.156.10011.2.3.1.209" codeSystemName="专业技术职务类别代码表"/>
+        </professionalTechnicalPosition>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <participant typeCode="CON">
+    <associatedEntity classCode="ECON">
+      <associatedPerson>
+        <name>蒋丽瑶副主任医师,薛惠燕副主任医师,王月琴主治医师,潘美平住院医师,周露露住院医师</name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+  <participant typeCode="ORG">
+    <associatedEntity classCode="ECON">
+      <id root="2.16.156.10011.1.4" extension="医务人员编码"/>
+      <associatedPerson>
+        <name>NA</name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <effectiveTime value="20220430000000"/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization>
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="47"/>
+                <name>47床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-6C18"/>
+                    <name>1-6C18病房</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2201    "/>
+                        <name>妇产科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1002    "/>
+                            <name>妇产科一病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="10219-4" displayName="Surgical operation note preoperative Dx" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.092.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院日期时间"/>
+              <value xsi:type="TS" value="20220430000000"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="术前诊断编码"/>
+              <value xsi:type="CD" code="O34.201" displayName="妊娠合并子宫瘢痕" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="术前诊断编码"/>
+              <value xsi:type="CD" code="O41.000" displayName="羊水过少" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="术前诊断编码"/>
+              <value xsi:type="CD" code="Z35.900" displayName="高危妊娠监督" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="18776-5" displayName="TREATMENT PLAN" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.094.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="拟实施手术及操作名称"/>
+              <value xsi:type="ST">剖宫产术，子宫下段横切口</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.093.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="拟实施手术及操作编码"/>
+              <value xsi:type="CD" code="74.1x01" displayName="剖宫产术，子宫下段横切口" codeSystem="2.16.156.10011.2.3.3.12" codeSystemName="手术(操作)代码表(ICD-9-CM)"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.187.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="拟实施手术目标部位名称"/>
+              <value xsi:type="ST">无</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.221.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="拟实施手术及操作日期时间"/>
+              <value xsi:type="TS" value="20220430144510"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.073.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="拟实施麻醉方法代码"/>
+              <value xsi:type="CD" code="9" displayName="其他麻醉方法" codeSystem="2.16.156.10011.2.3.1.159" codeSystemName="麻醉方法代码表"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="47519-4" displayName="HISTORY OF PROCEDURES" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.254.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术要点"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.271.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="术前准备"/>
+              <value xsi:type="ST">①若发生严重并发症如心跳呼吸骤停，病人可能在术中/后死亡（或无法挽回的脑死亡）。②术中可能发生不可避免的邻近器官/血管/神经损伤、难以控制的大出血。③可能情况变化导致手术进程中断、更改手术方案或再次手术。④术中可能出现其他无法预料或不能防范的意外和风险。⑤本次手术还可能发生下列情况: 新生儿畸形、窒息、抢救可能；羊水栓塞，危及母婴生命可能；术中发现胎盘严重粘连、植入，剥离困难，需切除子宫可能；盆腔粘连广泛、严重可损伤肠管、膀胱及输尿管、子宫动静脉可能；术中羊水栓塞危及母婴生命安全可能；术中托头困难需使用产钳有损伤胎儿可能；术中大出血需输血、使用昂贵促宫缩药物、子宫动脉结扎甚至子宫切除可能。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.340.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术指征"/>
+              <value xsi:type="ST">妊娠合并子宫瘢痕 目前无手术禁忌症。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.301.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术方案"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE09.00.119.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="注意事项"/>
+              <value xsi:type="ST">①术后形成血栓，血栓脱落导致心脑肺梗塞，可能危及生命，此并发症并非罕见。②术后可能出现出血、宫腔感染、手术切口裂开、切口疝等并发症。③术后可能出现肺部或严重时全身感染、脏器功能衰竭（含DIC）、水电解质平衡紊乱。④可能诱发原有或潜在疾病恶化。⑤如分泌物、呕吐物、出血、喉水肿导致呼吸道阻塞，可能出现窒息而危及生命。⑥除上述情况外，可能出现其他无法预料或不能防范的并发症。⑦本次手术还可能发生下列情况：产妇可能出现尿路感染；肠梗阻、肠粘连；双下肢静脉栓塞、心脑肺栓塞；产后晚期大出血，需输血甚至再次手术切除子宫；子宫切口血肿、瘢痕憩室、子宫内膜异位症；腹部创口感染、裂开导致延期愈合、腹膜炎；月经失调、子宫内膜异位；异位妊娠发生率增高等可能。新生儿有B超未发现的畸形、心肺发育不全、新生儿窒息需抢救或转上级医院、吸入性肺炎，缺血缺氧性脑病、脑瘫、病情严重需转院治疗可能。 在护理方面：术中需密切关注生命体征、注意输液速度；术后需要注意会阴清洁卫生，督促早翻身预防褥疮等。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code displayName="讨论总结"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.018.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="讨论意见"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.018.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="讨论结论"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

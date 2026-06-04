@@ -1,0 +1,236 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId extension="POCD_MT000040" root="2.16.840.1.113883.1.3"/>
+  <templateId root="2.16.156.10011.2.1.1.24"/>
+  <id extension="21446eedd120495fb5b6" root="2.16.156.10011.1.1"/>
+  <code code="C0004" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>西药处方</title>
+  <effectiveTime value="20220610103806"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget contextControlCode="OP" typeCode="RCT">
+    <patientRole classCode="PAT">
+      <id extension="1000146503" root="2.16.156.10011.1.11"/>
+      <id extension="698200" root="2.16.156.10011.1.20"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id extension="330***********3818" root="2.16.156.10011.1.3"/>
+        <name>林**</name>
+        <administrativeGenderCode code="1" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)" displayName="男性"/>
+        <age unit="岁" value="64"/>
+      </patient>
+      <providerOrganization>
+        <id root="2.16.156.10011.1.26"/>
+        <name>中医科</name>
+        <asOrganizationPartOf>
+          <wholeOrganization>
+            <id extension="33030200-2" root="2.16.156.10011.1.5"/>
+            <name>温州市鹿城区人民医院</name>
+          </wholeOrganization>
+        </asOrganizationPartOf>
+      </providerOrganization>
+    </patientRole>
+  </recordTarget>
+  <author contextControlCode="OP" typeCode="AUT">
+    <time value="20211104"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id extension="0104        " root="2.16.156.10011.1.7"/>
+      <assignedPerson>
+        <name>杨武贵</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id extension="33030200-2" root="2.16.156.10011.1.5"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <legalAuthenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id extension="0238        " root="2.16.156.10011.1.4"/>
+      <code displayName="处方审核药剂师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>周射辉</name>
+      </assignedPerson>
+    </assignedEntity>
+  </legalAuthenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id extension="0238        " root="2.16.156.10011.1.4"/>
+      <code displayName="处方调配药剂师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>周射辉</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id extension="0294        " root="2.16.156.10011.1.4"/>
+      <code displayName="处方核对药剂师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>康欣玥</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id extension="0294        " root="2.16.156.10011.1.4"/>
+      <code displayName="处方发药药剂师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>康欣玥</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="诊断代码"/>
+              <value code="J40.x00" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="支气管炎" xsi:type="CD"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10160-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HISTORY OF MEDICATION USE"/>
+          <text/>
+          <entry>
+            <substanceAdministration classCode="SBADM" moodCode="EVN">
+              <routeCode code="1" codeSystem="2.16.156.10011.2.3.1.158" codeSystemName="用药途径代码表" displayName="口服"/>
+              <doseQuantity unit="片    " value="1.00"/>
+              <rateQuantity>
+                <translation code="01" displayName="bid"/>
+              </rateQuantity>
+              <administrationUnitCode code="01" codeSystem="2.16.156.10011.2.3.1.211" codeSystemName="药物剂型代码表" displayName="片剂(素片、压制片),浸膏片,非包衣片"/>
+              <consumable>
+                <manufacturedProduct>
+                  <manufacturedLabeledDrug>
+                    <name>雷贝拉唑钠肠溶片</name>
+                  </manufacturedLabeledDrug>
+                </manufacturedProduct>
+              </consumable>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE08.50.043.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="药物规格"/>
+                  <value xsi:type="ST">10mg*14片/盒</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.135.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="药物使用总剂量"/>
+                  <value value="1.00" xsi:type="PQ"/>
+                </observation>
+              </entryRelationship>
+            </substanceAdministration>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.294.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="处方有效天数"/>
+              <value unit="天" value="1" xsi:type="PQ"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE08.50.056.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="处方药品组号"/>
+              <value value="0" xsi:type="INT"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="处方备注信息"/>
+              <value xsi:type="ST">-</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10160-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HISTORY OF MEDICATION USE"/>
+          <text/>
+          <entry>
+            <substanceAdministration classCode="SBADM" moodCode="EVN">
+              <routeCode code="1" codeSystem="2.16.156.10011.2.3.1.158" codeSystemName="用药途径代码表" displayName="口服"/>
+              <doseQuantity unit="片    " value="1.00"/>
+              <rateQuantity>
+                <translation code="01" displayName="bid"/>
+              </rateQuantity>
+              <administrationUnitCode code="43" codeSystem="2.16.156.10011.2.3.1.211" codeSystemName="药物剂型代码表" displayName="滴眼剂,洗眼剂,粉剂眼药"/>
+              <consumable>
+                <manufacturedProduct>
+                  <manufacturedLabeledDrug>
+                    <name>乙酰半胱氨酸泡腾片</name>
+                  </manufacturedLabeledDrug>
+                </manufacturedProduct>
+              </consumable>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE08.50.043.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="药物规格"/>
+                  <value xsi:type="ST">0.6g*6片/瓶</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.135.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="药物使用总剂量"/>
+                  <value value="1.00" xsi:type="PQ"/>
+                </observation>
+              </entryRelationship>
+            </substanceAdministration>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.294.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="处方有效天数"/>
+              <value unit="天" value="1" xsi:type="PQ"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE08.50.056.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="处方药品组号"/>
+              <value value="0" xsi:type="INT"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="处方备注信息"/>
+              <value xsi:type="ST">-</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="48768-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="PAYMENT SOURCES"/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE07.00.004.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="处方药品金额"/>
+              <value currency="元" value="29.60" xsi:type="MO"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

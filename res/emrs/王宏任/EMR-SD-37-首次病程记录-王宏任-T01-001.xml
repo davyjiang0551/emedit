@@ -1,0 +1,218 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.57"/>
+  <id root="2.16.156.10011.1.1" extension="533da91f3c124645b5c8"/>
+  <code code="C0037" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>首次病程记录</title>
+  <effectiveTime value="20220610102707"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.12" extension="0274936"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="-"/>
+        <name>王**</name>
+        <administrativeGenderCode code="1" displayName="男性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <birthTime value="19301231"/>
+        <age value="91" unit="岁"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20211231130328"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0553"/>
+      <assignedPerson>
+        <name>周超凡</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <legalAuthenticator>
+    <time value="20211231130328"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="NA"/>
+      <code displayName="上级医师"/>
+      <assignedPerson>
+        <name>主治医师/翁贤君</name>
+      </assignedPerson>
+    </assignedEntity>
+  </legalAuthenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="2002/0142"/>
+      <code displayName="住院医师"/>
+      <assignedPerson>
+        <name>主治医师/翁贤君</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <effectiveTime/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization>
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="17"/>
+                <name>17床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-14B08"/>
+                    <name>1-14B08病</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2901    "/>
+                        <name>康复科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1010    "/>
+                            <name>康复病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="10154-3" displayName="CHIEF COMPLAINT" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.01.119.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="主诉"/>
+              <value xsi:type="ST">右侧肢体无力5年余</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" displayName="Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.133.00" displayName="病例特点" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">1.一般情况：患者王**，男，91岁。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.028.00" displayName="中医“四诊”观察结果" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.070.00" displayName="诊断依据" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">患者，男性，91岁，既往有高血压病病史10余年，40余年前有“肺结核”病史（已治愈），“双眼白内障”病史数年，行手术治疗。此次因“右侧肢体无力5年余”收住入院。体检：右侧鼻唇沟偏浅，伸舌不配合，肌力配合欠佳，双侧可见自主活动，四肢肌张力增高，双侧巴氏征阳性。辅助检查：同上。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="初步诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="G24.902" displayName="运动障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="初步诊断-中医病名代码">
+                <qualifier>
+                  <name displayName="中医病名代码"/>
+                </qualifier>
+              </code>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="初步诊断-中医证候代码">
+                <qualifier>
+                  <name displayName="中医证候代码"/>
+                </qualifier>
+              </code>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" displayName="鉴别诊断-西医诊断名称" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">疼痛</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.172.00" displayName="鉴别诊断-中医病名名称" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">其他证候类术语</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN ">
+              <code code="DE05.10.172.00" displayName="鉴别诊断-中医证候名称" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录">
+                <qualifier>
+                  <name displayName="中医证候名称"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">其他证候类术语</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="18776-5" displayName="TREATMENT PLAN" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" displayName="诊疗计划" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">1.运动障碍护理常规，2级护理，鼻饲饮食，监测血压。 2.完善各项入院常规检查如血常规、凝血功能、血生化，评估病情。 3. 予氨氯地平片控制血压，“巴氯芬”降低肌张力，“甲钴胺”营养神经，“美金刚”改善认知，“非那雄胺片联合坦洛新缓释片”改善前列腺增生，“莫沙比利片”促胃肠蠕动，“复方消化酶”促消化，“桉柠蒎肠溶软胶囊”化痰，“瑞代营养液”鼻饲营养支持，“开塞露联合大黄苏打片”通便等对症支持治疗；另患者双肾囊肿、前列腺增生伴结石，现无症状，可定期门诊B超复查。陈旧性肺结核、慢性阻塞性肺气肿，建议呼吸科门诊随访。 4.康复治疗方案拟予以运动疗法，作业疗法，配合理疗治疗，改善ADL功能，改善脑功能。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.300.00" displayName="治则治法" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

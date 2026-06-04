@@ -1,0 +1,689 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.73"/>
+  <id root="2.16.156.10011.1.1" extension="dbcc25640f454b87b5b9"/>
+  <code code="C0053" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>出院小结</title>
+  <effectiveTime value="20220610102709"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.19" extension="4031"/>
+      <id root="2.16.156.10011.1.12" extension="0274936"/>
+      <addr use="H">
+        <houseNumber>鹿城区</houseNumber>
+        <streetName>鹿城区</streetName>
+        <township>鹿城区</township>
+        <county>龙泉市</county>
+        <city>丽水市</city>
+        <state>浙江省</state>
+        <postalCode>323700</postalCode>
+      </addr>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="不详"/>
+        <name>王**</name>
+        <administrativeGenderCode code="1" displayName="男性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <maritalStatusCode code="30" displayName="丧偶" codeSystem="2.16.156.10011.2.3.3.5" codeSystemName="婚姻状况代码表(GB/T 2261.2)"/>
+        <age value="90" unit="岁"/>
+        <occupation>
+          <occupationCode code="80" displayName="退(离)休人员" codeSystem="2.16.156.10011.2.3.3.13" codeSystemName="从业状况(个人身体)代码表(GB/T 2261.4)"/>
+        </occupation>
+      </patient>
+      <providerOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </providerOrganization>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time xsi:type="TS" value="20220217140546"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0553"/>
+      <assignedPerson>
+        <name>周超凡</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <legalAuthenticator typeCode="LA">
+    <time value="20220217140546"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.7" extension="0553        "/>
+      <code displayName="住院医师"/>
+      <assignedPerson>
+        <name>周超凡</name>
+      </assignedPerson>
+    </assignedEntity>
+  </legalAuthenticator>
+  <authenticator typeCode="AUTHEN">
+    <time value="20220217140546"/>
+    <signatureCode/>
+    <assignedEntity classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.4" extension="0142"/>
+      <code displayName="上级医师"/>
+      <assignedPerson classCode="PSN">
+        <name>翁贤君</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <participant typeCode="NOT">
+    <associatedEntity classCode="ECON">
+      <telecom value="13958750909"/>
+      <associatedPerson>
+        <name>王松</name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf typeCode="COMP">
+    <encompassingEncounter classCode="ENC" moodCode="EVN">
+      <effectiveTime>
+        <low value="20211231091800"/>
+        <high value="20220217135416"/>
+      </effectiveTime>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization>
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="17"/>
+                <name>17床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-14B08"/>
+                    <name>1-14B08房间</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2901    "/>
+                        <name>康复科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1010    "/>
+                            <name>康复病区</name>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="11450-4" displayName="PROBLEM LIST" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.148.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院情况"/>
+              <value xsi:type="ST">患者，男性，91岁，既往有高血压病病史10余年，40余年前有“肺结核”病史（已治愈），“双眼白内障”病史数年行手术治疗，此次因“右侧肢体无力5年余”入院。查体：T 36.7℃，P 76次/分，R 19次/分，BP 143/74mmHg。神志清，查体配合欠佳，双侧瞳孔等大等圆，直径约2.5mm，对光反射存在，右侧鼻唇沟偏浅，伸舌不配合，颈软，双肺呼吸音稍粗，双肺未闻及明显干湿性罗音，心律齐，心音中等，各瓣膜未闻及病理性杂音，腹部触诊不配合，肌力配合欠佳，四肢可见自主活动，四肢肌张力增高，双侧巴氏征阳性。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="46241-6" displayName="HOSPITAL ADMISSION DX" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I69.102" displayName="脑出血后遗症" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I69.102" displayName="脑出血后遗症" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="G24.902" displayName="运动障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="G24.902" displayName="运动障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I10.x00" displayName="特发性(原发性)高血压" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I10.x00" displayName="特发性(原发性)高血压" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="B90.902" displayName="陈旧性肺结核" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="B90.902" displayName="陈旧性肺结核" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="F06.800" displayName="脑损害和功能障碍及躯体疾病引起的其他特指的精神障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="F06.800" displayName="脑损害和功能障碍及躯体疾病引起的其他特指的精神障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="R13.x00" displayName="吞咽困难" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="R13.x00" displayName="吞咽困难" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="J44.900" displayName="慢性阻塞性肺病" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="J44.900" displayName="慢性阻塞性肺病" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="N40.x00" displayName="前列腺增生" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="N40.x00" displayName="前列腺增生" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="N42.000" displayName="前列腺结石" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="N42.000" displayName="前列腺结石" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="H59.001" displayName="白内障术后玻璃体综合征" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="H59.001" displayName="白内障术后玻璃体综合征" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-中医病名代码"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-中医病名代码"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-中医证候代码"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院诊断-中医证候代码"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="11535-2" displayName="Discharge Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医病名代码"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医病名代码"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医证候代码"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-中医证候代码"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.028.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中医“四诊”观察结果"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.01.117.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院时症状与体征"/>
+              <value xsi:type="ST">神志清，查体配合欠佳，双侧瞳孔等大等圆，直径约2.5mm，对光反射存在，右侧鼻唇沟偏浅，伸舌不配合，颈软，双肺呼吸音稍粗，双肺闻及少许湿性罗音及哮鸣音，心律齐，心音中等，各瓣膜未闻及病理性杂音，腹部触诊不配合，肌力配合欠佳，四肢可见自主活动，四肢肌张力增高，双侧巴氏征阳性</value>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.193.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院情况"/>
+              <value xsi:type="ST">患者腹胀症状较前缓解，仍有咳嗽咳痰，伴喘息，无发热畏寒。查体：神志清，查体配合欠佳，双侧瞳孔等大等圆，直径约2.5mm，对光反射存在，右侧鼻唇沟偏浅，伸舌不配合，颈软，双肺呼吸音稍粗，双肺闻及少许湿性罗音及哮鸣音，心律齐，心音中等，各瓣膜未闻及病理性杂音，腹部触诊不配合，肌力配合欠佳，四肢可见自主活动，四肢肌张力增高，双侧巴氏征阳性。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="47519-4" displayName="HISTORY OF PROCEDURES" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <procedure classCode="PROC" moodCode="EVN">
+              <code code="99.9900" displayName="其他各类操作" codeSystem="2.16.156.10011.2.3.3.12" codeSystemName="手术(操作)代码表(ICD-9-CM)"/>
+              <statusCode/>
+              <effectiveTime value="20211231092609"/>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.257.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口类别代码"/>
+                  <value xsi:type="CD" code="1" displayName="0类切口" codeSystem="2.16.156.10011.2.3.1.256" codeSystemName="手术切口类别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.147.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="切口愈合等级代码"/>
+                  <value xsi:type="CD" code="9" displayName="其他" codeSystem="2.16.156.10011.2.3.1.257" codeSystemName="手术切口愈合等级代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.073.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="麻醉方法代码"/>
+                  <value xsi:type="CD" code="9" displayName="其他麻醉方法" codeSystem="2.16.156.10011.2.3.1.159" codeSystemName="麻醉方法代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.063.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术过程"/>
+                  <value xsi:type="ST">NA</value>
+                </observation>
+              </entryRelationship>
+            </procedure>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="18776-5" codeSystem="2.16.840.1.113883.6.1" displayName="TREATMENT PLAN" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.300.00" codeSystem="2.16.156.10011.2.3.3.15" codeSystemName="卫生信息数据元目录" displayName="治则治法"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="8648-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Hospital Course"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.296.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="诊疗过程描述"/>
+              <value xsi:type="ST">入院后完善相关检查：2022-01-01血常规+C反应蛋白测定,检验报告：白细胞计数 10.26*10^9/L ↑，中性粒细胞百分比 64.3%，红细胞计数 4.26*10^12/L ↓，血红蛋白 134g/L，血小板 234*10^9/L，C反应蛋白 48.76mg/L ↑。2022-01-01凝血功能检查,检验报告：凝血酶原时间 13.3秒，国际标准化比值 1.00，活化部分凝血活酶时间 28.3秒 ↓，凝血酶时间 16.0秒。2022-01-01大生化,检验报告：葡萄糖 5.58mmol/L，肌酐 83.3umol/L，尿酸 377.0umol/L，白蛋白 36.6g/L ↓，丙氨酸氨基转移酶 13U/L，天门冬氨酸氨基转移酶 20U/L，总胆固醇 3.92mmol/L，甘油三酯 1.05mmol/L，高密度脂蛋白 1.44mmol/L，低密度脂蛋白 2.11mmol/L，钾 4.09mmol/L，钠 134.6mmol/L ↓，氯 101.1mmol/L。2022-01-01 CT摄片(胸部+心脏CT平扫(报告单号:518648))检查报告：检查结果两肺慢性支气管炎、两肺气肿（小叶中心型）伴局部支扩。两肺散在炎性、纤维灶。两侧胸腔少量积液伴胸膜轻度增厚冠脉及胸、腹主动脉管壁钙化纵隔内多个小淋巴结显示附及：两肾多发囊肿。2022-01-07痰液细菌培养及鉴定,检验报告：阿米卡星敏感，环丙沙星敏感，头孢哌酮/舒巴坦敏感，亚胺培南耐药，左氧氟沙星敏感。2022-01-11血气分析,检验报告：酸碱度 7.28 ↓，二氧化碳分压 34.1mmHg ↓，氧分压 61.8mmHg ↓，氧饱和度 88.6% ↓，乳酸 10.65mmol/L ↑，实际碳酸氢根 16.2mmol/L ↓，细胞外液碱剩余 -10.5mmol/L ↓，碱剩余 -9.4mmol/L ↓。2022-01-11急诊血常规+急诊C-反应蛋白测定,检验报告：白细胞计数 17.90*10^9/L ↑，中性粒细胞百分比 90.5% ↑，红细胞计数 4.79*10^12/L，血红蛋白 148g/L，血小板 298*10^9/L，C反应蛋白 33.84mg/L ↑。2022-01-11急诊凝血功能检查+D-二聚体测定,检验报告：凝血酶原时间 13.6秒，国际标准化比值 1.03，纤维蛋白原测定 4.22g/L ↑，凝血酶时间 18.5秒，D-二聚体 2.33mg/L ↑。2022-01-11急诊心功能,急诊肾功能,急诊肝功能,急诊葡萄糖,检验报告：急诊葡萄糖 9.86mmol/L，急诊谷丙转氨酶 72U/L ↑，乳酸脱氢酶 338U/L ↑。2022-01-11 CT摄片(全腹部+盆腔+肛门CT平扫(社)(报告单号:518648))检查报告：检查结果两肾囊肿考虑；膀胱壁增厚:提示膀胱炎可能,前列腺肥大伴钙化；胆囊颈部小结石不全性肠梗阻左侧腹股沟斜疝胃内导管置入；另见；两肺下叶炎性灶。2022-01-11血气分析,检验报告：酸碱度 7.39，二氧化碳分压 34.3mmHg ↓，氧分压 61.1mmHg ↓，氧饱和度 74.5% ↓，乳酸 4.06mmol/L ↑，实际碳酸氢根 20.6mmol/L ↓，细</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.113.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="治疗结果代码"/>
+              <value xsi:type="CD" code="4" displayName="恶化" codeSystem="2.16.156.10011.2.3.1.148" codeSystemName="病情转归代码表"/>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.310.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="实际住院天数"/>
+              <value xsi:type="PQ" value="48" unit="天"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="46209-3" codeSystem="2.16.840.1.113883.6.1" displayName="Provider Orders" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE08.50.047.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中药煎煮方法"/>
+              <value xsi:type="ST">无</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.136.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中药用药方法"/>
+              <value xsi:type="ST">无</value>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.287.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院医嘱"/>
+              <value xsi:type="ST">无</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="30954-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="STUDIES SUMMARY"/>
+          <text/>
+          <entry typeCode="COMP" contextConductionInd="true">
+            <organizer classCode="BATTERY" moodCode="EVN">
+              <statusCode/>
+              <component typeCode="COMP" contextConductionInd="true">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE04.50.128.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="阳性辅助检查结果"/>
+                  <value xsi:type="ST"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry typeCode="COMP" contextConductionInd="true">
+            <organizer classCode="BATTERY" moodCode="EVN">
+              <statusCode/>
+              <component typeCode="COMP" contextConductionInd="true">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE04.50.128.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="阳性辅助检查结果"/>
+                  <value xsi:type="ST"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

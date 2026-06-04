@@ -1,0 +1,186 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId extension="POCD_MT000040" root="2.16.840.1.113883.1.3"/>
+  <templateId root="2.16.156.10011.2.1.1.42"/>
+  <id extension="76727e9471e3473c98e8" root="2.16.156.10011.1.1"/>
+  <code code="C0022" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>高值耗材使用记录</title>
+  <effectiveTime value="20220610102748"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget contextControlCode="OP" typeCode="RCT">
+    <patientRole classCode="PAT">
+      <id extension="0275580" root="2.16.156.10011.1.12"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id extension="522***********4010" root="2.16.156.10011.1.3"/>
+        <name>周**</name>
+        <administrativeGenderCode code="1" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)" displayName="男性"/>
+        <age unit="岁" value="44"/>
+      </patient>
+      <providerOrganization>
+        <id extension="33030200-2" root="2.16.156.10011.1.5"/>
+        <name>温州市鹿城区人民医院</name>
+      </providerOrganization>
+    </patientRole>
+  </recordTarget>
+  <author contextControlCode="OP" typeCode="AUT">
+    <time value="20220315111603"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id extension="0696" root="2.16.156.10011.1.7"/>
+      <code displayName="护士"/>
+      <assignedPerson>
+        <name>金李珍</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id extension="33030200-2" root="2.16.156.10011.1.5"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <authenticator>
+    <time value="20220329100912"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id extension="0696" root="2.16.156.10011.1.4"/>
+      <code displayName="护士"/>
+      <assignedPerson>
+        <name>金李珍</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf typeCode="COMP">
+    <encompassingEncounter classCode="ENC" moodCode="EVN">
+      <code/>
+      <effectiveTime nullFlavor="NI">
+        <low value="20220329100912"/>
+        <high value="20220329100912"/>
+      </effectiveTime>
+      <location typeCode="LOC">
+        <healthCareFacility classCode="SDLOC">
+          <serviceProviderOrganization classCode="ORG" determinerCode="INSTANCE">
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization determinerCode="INSTANCE" classCode="ORG">
+                <id extension="29" root="2.16.156.10011.1.22"/>
+                <name>29床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id extension="01" root="2.16.156.10011.1.21"/>
+                    <name>01房</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id extension="2701" root="2.16.156.10011.1.26"/>
+                        <name>骨科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id extension="1008" root="2.16.156.10011.1.27"/>
+                            <name>骨科病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id extension="33030200-2" root="2.16.156.10011.1.5"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value code="S39.910" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="腰部软组织损伤" xsi:type="CD"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value code="S92.200" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="跗骨骨折，其他的" xsi:type="CD"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value code="S82.600" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="外踝骨折" xsi:type="CD"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value code="S01.001" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="头皮裂伤" xsi:type="CD"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value code="N20.000" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="肾结石" xsi:type="CD"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10160-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HISTORY OF MEDICATION USE"/>
+          <text/>
+          <entry>
+            <substanceAdministration classCode="SBADM" moodCode="EVN">
+              <text/>
+              <routeCode nullFlavor="OTH">
+                <originalText>右外踝关节骨折切开复位钢板内固</originalText>
+              </routeCode>
+              <doseQuantity unit="块" value="1"/>
+              <consumable>
+                <manufacturedProduct>
+                  <id extension="0"/>
+                  <manufacturedMaterial>
+                    <name>金属锁定接骨腓骨远端锁定板</name>
+                  </manufacturedMaterial>
+                  <manufacturerOrganization>
+                    <name>山东康盛医疗器械有限公司</name>
+                    <asOrganizationPartOf>
+                      <wholeOrganization>
+                        <name>上海茭健医疗器械销售中心</name>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </manufacturerOrganization>
+                </manufacturedProduct>
+              </consumable>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE08.50.058.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="植入性耗材标志"/>
+                  <value value="false" xsi:type="BL"/>
+                </observation>
+              </entryRelationship>
+            </substanceAdministration>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

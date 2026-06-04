@@ -1,0 +1,163 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.58"/>
+  <id root="2.16.156.10011.1.1" extension="807d11928eaa4082b62e"/>
+  <code code="C0038" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>日常病程记录</title>
+  <effectiveTime value="20220610102707"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.12" extension="0274936"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="未带"/>
+        <name>王**</name>
+        <administrativeGenderCode code="1" displayName="男性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <birthTime value="19301231"/>
+        <age value="90" unit="岁"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20220111185920"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0553"/>
+      <assignedPerson>
+        <name>周超凡</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <authenticator>
+    <time value="20220111185920"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="2003/0553"/>
+      <code displayName="医师签名"/>
+      <assignedPerson>
+        <name>医师/周超凡</name>
+        <professionalTechnicalPosition>
+          <professionaltechnicalpositionCode code="4" displayName="师级/助理" codeSystem="2.16.156.10011.2.3.1.209" codeSystemName="专业技术职务类别代码表"/>
+        </professionalTechnicalPosition>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <code displayName="记录日期时间"/>
+      <effectiveTime xsi:type="IVL_TS" value="20220111185920"/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization classCode="ORG" determinerCode="INSTANCE">
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="17"/>
+                <name>17床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-14B08"/>
+                    <name>1-14B08病</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2901    "/>
+                        <name>康复科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1010    "/>
+                            <name>康复病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="11450-4" displayName="PROBLEM LIST" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.309.00" displayName="住院病程" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">患者有咳嗽咳痰，伴喘息，呼吸促，尿量少，未排便。查体：T36.7℃，P105次/分，R27次/分，BP135/87mmHg，双肺呼吸音稍粗，双肺闻及明显哮鸣音及少量湿性罗音，心律齐，心音中等，各瓣膜未闻及病理性杂音，腹部触诊不配合。辅检：2022-01-11血气分析,检验报告：酸碱度 7.28 ↓，二氧化碳分压 34.1mmHg ↓，氧分压 61.8mmHg ↓，氧饱和度 88.6% ↓，乳酸 10.65mmol/L ↑，实际碳酸氢根 16.2mmol/L ↓，细胞外液碱剩余 -10.5mmol/L ↓，碱剩余 -9.4mmol/L ↓。2022-01-11急诊血常规+急诊C-反应蛋白测定,检验报告：白细胞计数 17.90*10^9/L ↑，中性粒细胞百分比 90.5% ↑，红细胞计数 4.79*10^12/L，血红蛋白 148g/L，血小板 298*10^9/L，C反应蛋白 33.84mg/L ↑。2022-01-11急诊凝血功能检查+D-二聚体测定,检验报告：凝血酶原时间 13.6秒，国际标准化比值 1.03，纤维蛋白原测定 4.22g/L ↑，凝血酶时间 18.5秒，D-二聚体 2.33mg/L ↑。2022-01-11急诊心功能,急诊肾功能,急诊肝功能,急诊葡萄糖,检验报告：急诊葡萄糖 9.86mmol/L，急诊谷丙转氨酶 72U/L ↑，乳酸脱氢酶 338U/L ↑。2022-01-11 CT摄片(全腹部+盆腔+肛门CT平扫(社)(报告单号:518648))检查报告：检查结果两肾囊肿考虑；膀胱壁增厚:提示膀胱炎可能,前列腺肥大伴钙化；胆囊颈部小结石不全性肠梗阻左侧腹股沟斜疝胃内导管置入；另见；两肺下叶炎性灶。今查房了解病情后：患者之前呕吐出胃内容物，复查血炎症指标仍偏高，考虑有吸入性肺炎，目前头孢曲松针抗肺部感染治疗疗程已到，今予停给予头孢曲松针，并根据之前痰培养药敏试验结果，予舒普深针2.0 ivgtt q8h抗感染治疗；患者喘息明显、呼吸促，双肺闻及明显哮鸣音，予甲泼尼龙针抗炎，多索茶碱针平喘及补液等对症治疗；根据血气分析结果，考虑患者提示“代谢性酸中毒”，存在I型呼吸衰竭，已告知家属容易合并肺性脑病，严重心律失常、心功能衰竭、心肌梗死及感染中毒性休克、心源性休克及多器官功能衰竭等并发症；另患者腹胀、未排便，腹部CT提示“不全性肠梗阻”，目前“肠梗阻”诊断明确，目前继续给予禁食，密切关注患者排便排气情况。考虑病情危重，已告知家属建议转上级医院治疗，但家属拒绝转上级医院治疗。拟近日复查血炎症指标、血气分析及BNP等实验室检查等评估感染情况及心功能。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" displayName="Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.028.00" displayName="中医“四诊”观察结果" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="18776-5" displayName="TREATMENT PLAN" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.131.00" displayName="辩证论治" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10160-0" displayName="HISTORY OF MEDICATION USE" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE08.50.047.00" displayName="中药饮片煎煮法" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.136.00" displayName="中药用药方法的描述" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

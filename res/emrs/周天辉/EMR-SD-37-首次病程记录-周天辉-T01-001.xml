@@ -1,0 +1,218 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.57"/>
+  <id root="2.16.156.10011.1.1" extension="22be3f4c8fdc4967b761"/>
+  <code code="C0037" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>首次病程记录</title>
+  <effectiveTime value="20220610102748"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.12" extension="0275580"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="522***********4010"/>
+        <name>周**</name>
+        <administrativeGenderCode code="1" displayName="男性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <birthTime value="19770805"/>
+        <age value="45" unit="岁"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20220308155847"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0144"/>
+      <assignedPerson>
+        <name>黄顺利</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <legalAuthenticator>
+    <time value="20220308155847"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="NA"/>
+      <code displayName="上级医师"/>
+      <assignedPerson>
+        <name>副主任医师/欧高平</name>
+      </assignedPerson>
+    </assignedEntity>
+  </legalAuthenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="2001/0146"/>
+      <code displayName="住院医师"/>
+      <assignedPerson>
+        <name>副主任医师/欧高平</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <effectiveTime/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization>
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="29"/>
+                <name>29床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-12B11"/>
+                    <name>1-12B11病</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2701    "/>
+                        <name>骨科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1008    "/>
+                            <name>骨科病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="10154-3" displayName="CHIEF COMPLAINT" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.01.119.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="主诉"/>
+              <value xsi:type="ST">外伤致右踝部右足肿痛不能行走6小时</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" displayName="Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.133.00" displayName="病例特点" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">1.一般情况：患者周**，男，44岁，汉族，离婚，工人，贵州省湄潭县人。既往于2021年在贵州省湄潭县中西医结合医院行了左肾经皮肾镜取石术，否认“高血压病、糖尿病、心脏病”病史，无外伤史，无药物食物过敏史。 2.现病史：患者于6小时前，因工作时摔伤致右踝部、右足出现疼痛，较剧，伴活动不便，不能下地行走，伴头部出血，伴腰部疼痛，无肢体麻木，无昏迷，无头晕，无胸痛胸闷，无腹痛腹胀，无恶心呕吐等不适。 3.查体：T 36.4℃，P 71次/分，R 20次/分，BP 119/73mmHg。神志清，推车入院，痛苦面貌，颈软，无抵抗，双瞳孔等大等圆，对光反射灵敏，心肺腹无殊；头部可见一长约4cm伤口，已缝合，右踝关右足肿胀明显，未见皮肤破裂出血，压痛存在，可及骨擦音，右踝关节右足活动障碍，右足血运感觉正常，右足背动脉搏动存在，腰部软组织稍肿胀，可及压痛，其余查体未见异常。 　　4.辅助检查：CT(2022-3-8本院):右侧腓骨下段骨折,断端分离、移位，右踝内侧楔骨撕脱性骨折；左侧额叶略高密度小结节，请结合MR检查,提示小脑轻度萎缩,大枕大池变异；右肺上叶微小结节，建议12个月随访,右肺中下叶纤维化灶。放射号：523482；X线(2022-3-8本院)：腰椎X平片未见明显异常。腹部B超（2022-3-8本院）肝胆脾胰肾未见明显外伤迹象，建议必要时复查,左肾小结石。血常规:WBC:11.03*10^9/L、N88.1%、RBC:4.61*10^12/L；凝血功能：正常；血浆D二聚体1.95mg/l；术前五项：全阴性；血型：A型，RH(+)；急诊电解质：正常；新冠病毒抗体IgM阴性、新冠病毒抗体IgG阴性；新型冠状病毒核酸检测 阴性。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.028.00" displayName="中医“四诊”观察结果" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.070.00" displayName="诊断依据" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">1.外伤致右踝部右足肿痛不能行走6小时。2.头部可见一长约4cm伤口，已缝合，右踝关右足肿胀明显，未见皮肤破裂出血，压痛存在，可及骨擦音，右踝关节右足活动障碍，右足血运感觉正常，右足背动脉搏动存在，腰部软组织稍肿胀，可及压痛。3.CT：右侧腓骨下段骨折,断端分离、移位，右踝内侧楔骨撕脱性骨折。4.腹部B超（2022-3-8本院）左肾小结石。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="初步诊断-西医诊断编码"/>
+              <value xsi:type="CD" code="S82.600" displayName="外踝骨折" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="初步诊断-中医病名代码">
+                <qualifier>
+                  <name displayName="中医病名代码"/>
+                </qualifier>
+              </code>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="初步诊断-中医证候代码">
+                <qualifier>
+                  <name displayName="中医证候代码"/>
+                </qualifier>
+              </code>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" displayName="鉴别诊断-西医诊断名称" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">疼痛</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.172.00" displayName="鉴别诊断-中医病名名称" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">其他证候类术语</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN ">
+              <code code="DE05.10.172.00" displayName="鉴别诊断-中医证候名称" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录">
+                <qualifier>
+                  <name displayName="中医证候名称"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">其他证候类术语</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="18776-5" displayName="TREATMENT PLAN" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" displayName="诊疗计划" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">1.检查计划：行二便常规、大生化、乙肝三系、心电图、头部MRI等检查。 2.治疗计划：（1）低盐普食，暂予石膏固定右踝部右足，甘露醇针125ml静脉滴注一天2次消肿（2）、头皮裂伤术后予隔日换药，术后第5天拆线。（3）在医师指导下行右踝关节功能锻炼。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.300.00" displayName="治则治法" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

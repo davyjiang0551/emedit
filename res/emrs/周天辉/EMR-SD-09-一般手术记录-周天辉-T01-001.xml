@@ -1,0 +1,470 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.29"/>
+  <id root="2.16.156.10011.1.1" extension="f3ba2fd93c284243b176"/>
+  <code code="C0009" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>一般手术记录</title>
+  <effectiveTime value="20220610102748"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.11" extension="0275580"/>
+      <id root="2.16.156.10011.1.12" extension="0275580"/>
+      <id root="2.16.156.10011.1.24" extension="-"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="522***********4010"/>
+        <name>周**</name>
+        <administrativeGenderCode code="1" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)" displayName="男性"/>
+        <age unit="岁" value="44"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20220315115424"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0144"/>
+      <assignedPerson>
+        <name>黄顺利</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <authenticator>
+    <time value="20220315115425"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0144"/>
+      <code displayName="手术者"/>
+      <assignedPerson>
+        <name>NA</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <effectiveTime value="20220308000000"/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization>
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="29"/>
+                <name>29床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-12B11"/>
+                    <name>1-12B11房</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2701    "/>
+                        <name>骨科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1008    "/>
+                            <name>骨科病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="11348-0" displayName="HISTORY OF PAST ILLNESS" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.062.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术史标志"/>
+              <value xsi:type="BL" value="true"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10219-4" displayName="Surgical operation note preoperative Dx" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="术前诊断编码"/>
+              <value xsi:type="CD" code="S82.600" displayName="外踝骨折" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="47519-4" displayName="HISTORY OF PROCEDURES" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <procedure classCode="PROC" moodCode="EVN">
+              <code code="79.3603" codeSystem="2.16.156.10011.2.3.3.12" codeSystemName="手术(操作)代码表(ICD-9-CM)" displayName="踝关节骨折切开复位内固定术"/>
+              <effectiveTime>
+                <low value="20220315094000"/>
+                <high value="20220315103500"/>
+              </effectiveTime>
+              <performer typeCode="PRF">
+                <assignedEntity>
+                  <id root="2.16.156.10011.1.4" extension="0144"/>
+                  <assignedPerson>
+                    <name>NA</name>
+                  </assignedPerson>
+                </assignedEntity>
+              </performer>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="Ⅰ助"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="Ⅱ助"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="0355"/>
+                  <code displayName="器械护士"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="0351"/>
+                  <code displayName="巡台护士"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>徐陈洁</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.094.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术（操作）名称"/>
+                  <value xsi:type="ST">踝关节骨折切开复位内固定术</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.256.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="患者实施手术所在的手术室编号"/>
+                  <value xsi:type="ST">1</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.255.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术级别"/>
+                  <value xsi:type="CD" code="3" displayName="三级手术" codeSystem="2.16.156.10011.2.3.1.258" codeSystemName="手术级别代码表"/>
+                </observation>
+              </entryRelationship>
+            </procedure>
+          </entry>
+          <entry>
+            <procedure classCode="PROC" moodCode="EVN">
+              <code code="79.3603" codeSystem="2.16.156.10011.2.3.3.12" codeSystemName="手术(操作)代码表(ICD-9-CM)" displayName="踝关节骨折切开复位内固定术"/>
+              <effectiveTime>
+                <low value="20220315094000"/>
+                <high value="20220315103500"/>
+              </effectiveTime>
+              <performer typeCode="PRF">
+                <assignedEntity>
+                  <id root="2.16.156.10011.1.4" extension="0144"/>
+                  <assignedPerson>
+                    <name>NA</name>
+                  </assignedPerson>
+                </assignedEntity>
+              </performer>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="Ⅰ助"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="Ⅱ助"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="0355"/>
+                  <code displayName="器械护士"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="0351"/>
+                  <code displayName="巡台护士"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>徐陈洁</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.094.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术（操作）名称"/>
+                  <value xsi:type="ST">踝关节骨折切开复位内固定术</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.256.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="患者实施手术所在的手术室编号"/>
+                  <value xsi:type="ST">1</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.255.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术级别"/>
+                  <value xsi:type="CD" code="3" displayName="三级手术" codeSystem="2.16.156.10011.2.3.1.258" codeSystemName="手术级别代码表"/>
+                </observation>
+              </entryRelationship>
+            </procedure>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="55103-6" displayName="Surgical operation note estimated blood loss" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.097.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出血量（mL）"/>
+              <value xsi:type="PQ" unit="mL" value="20"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="56836-0" displayName="History of blood transfusion" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.267.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="输血量（mL）"/>
+              <value xsi:type="PQ" unit="mL" value="0"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.264.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="输血反应标志"/>
+              <value xsi:type="BL" value="false"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10213-7" displayName="Surgical operation note anesthesia" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.073.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="麻醉方法代码"/>
+              <value code="1" displayName="全身麻醉" codeSystem="2.16.156.10011.2.3.1.159" codeSystemName="麻醉方法代码表" xsi:type="CD"/>
+              <performer>
+                <assignedEntity>
+                  <id/>
+                  <assignedPerson>
+                    <name>欧高平</name>
+                  </assignedPerson>
+                </assignedEntity>
+              </performer>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10160-0" displayName="History of medication use" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.136.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="术前用药">
+                <qualifier>
+                  <name displayName="术前用药"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">0.9%氯化钠针</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.136.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="术前用药">
+                <qualifier>
+                  <name displayName="术前用药"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">头孢呋辛钠针</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.136.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="术中用药">
+                <qualifier>
+                  <name displayName="术中用药"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.136.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="术中用药">
+                <qualifier>
+                  <name displayName="术中用药"/>
+                </qualifier>
+              </code>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10216-0" displayName="Surgical operation note fluids" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.268.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="输液量（mL）"/>
+              <value xsi:type="PQ" unit="mL" value="500"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10218-6" displayName="Surgical operation note postoperative Dx" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="术后诊断编码"/>
+              <value xsi:type="CD" code="S82.600" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="外踝骨折"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="8724-7" displayName="Surgical operation note description" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.063.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术过程描述"/>
+              <value xsi:type="ST">皮肤消毒描述：待麻醉起效后，患者取平卧位，抬高右小腿，常规碘伏消毒手术野，铺巾，外贴保护膜，上气囊止血带，压力0.6KPa,每小时放松10分钟。 手术经过：1.于右小腿下段沿腓骨外侧做一长约10cm的纵形切口，依次切开皮肤及皮下组织，暴露骨折端，术中见：右外踝长斜形骨折，骨折端旋转分离移位。 2.术中予清除骨折端软组织、凝血块，于右腓骨骨折端复位满意后用1枚螺钉固定，置入一枚5孔的腓骨远端外侧锁定接骨板，依次钻孔、测深，锁入远近分别5、3枚锁定螺钉；C臂机透视下见右踝关节骨折端对位对线良好，内固定物在位，冲洗创口，逐层缝合，敷料包扎，石膏固定右踝关节。 3.术中经过顺利，术中麻醉满意，术毕患者安返病房。 术中所用钢板、螺钉型号、生产厂家详见标签。</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.187.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术目标部位名称"/>
+                  <value xsi:type="ST">NA</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE08.50.037.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="介入物名称"/>
+                  <value xsi:type="ST">NA</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.260.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术体位代码"/>
+                  <value xsi:type="CD" code="1" displayName="仰卧位" codeSystem="2.16.156.10011.2.3.1.262" codeSystemName="手术体位代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE08.50.057.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="皮肤消毒描述"/>
+                  <value xsi:type="ST">皮肤消毒描述：待麻醉起效后，患者取平卧位，抬高右小腿，常规碘伏消毒手术野，铺巾，外贴保护膜，上气囊止血带，压力0.6KPa,每小时放松10分钟。 手术经过：1.于右小腿下段沿腓骨外侧做一长约10cm的纵形切</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.165.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="引流标志"/>
+                  <value xsi:type="BL" value="false"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="11537-8" displayName="Surgical drains" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.165.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="引流标志"/>
+              <value xsi:type="BL" value="false"/>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE08.50.044.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="引流材料名称"/>
+                  <value xsi:type="ST">NA</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE08.50.045.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="引流材料数目"/>
+                  <value xsi:type="ST">NA</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.341.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="放置部位"/>
+                  <value xsi:type="ST">NA</value>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

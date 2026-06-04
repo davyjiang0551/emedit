@@ -1,0 +1,2188 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId extension=" POCD_MT000040" root="2.16.840.1.113883.1.3"/>
+  <templateId root="2.16.156.10011.2.1.1.22"/>
+  <id extension="0a2a69ed8b774e3d874c" root="2.16.156.10011.1.1"/>
+  <code code="C0002" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>门(急)诊病历</title>
+  <effectiveTime value="20220610103806"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget contextControlCode="OP" typeCode="RCT">
+    <patientRole classCode="PAT">
+      <id extension="1000146503" root="2.16.156.10011.1.11"/>
+      <id extension="0" root="2.16.156.10011.1.24"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id extension="330***********3818" root="2.16.156.10011.1.3"/>
+        <name>林**</name>
+        <administrativeGenderCode code="1" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)" displayName="男性"/>
+        <birthTime value="19570919"/>
+        <age unit="岁" value="64"/>
+      </patient>
+      <providerOrganization>
+        <id root="2.16.156.10011.1.26"/>
+        <name>中医科</name>
+        <asOrganizationPartOf>
+          <wholeOrganization>
+            <id extension="33030200-2" root="2.16.156.10011.1.5"/>
+            <name>温州市鹿城区人民医院</name>
+          </wholeOrganization>
+        </asOrganizationPartOf>
+      </providerOrganization>
+    </patientRole>
+  </recordTarget>
+  <author contextControlCode="OP" typeCode="AUT">
+    <time value="20211105085300"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id extension="138267036051593217" root="2.16.156.10011.1.7"/>
+      <assignedPerson>
+        <name>杨武贵</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id extension="33030200-2" root="2.16.156.10011.1.5"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <legalAuthenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id extension="0104" root="2.16.156.10011.1.4"/>
+      <code displayName="责任医生"/>
+      <assignedPerson>
+        <name>杨武贵</name>
+      </assignedPerson>
+    </assignedEntity>
+  </legalAuthenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="48765-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Allergies adverse reactions alerts"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.023.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="过敏史标志"/>
+              <value value="false" xsi:type="BL"/>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE02.10.022.00" displayName="过敏史" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+                  <value xsi:type="ST">无药物、食物过敏史</value>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10154-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="CHIEF COMPLAINT"/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.01.119.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="主诉"/>
+              <value xsi:type="ST">咳嗽，咯痰，气喘反复发作15年，加剧15天。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10164-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HISTORY OF PRESENT ILLNESS"/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.071.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="现病史"/>
+              <value xsi:type="ST">无</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="11348-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HISTORY OF PAST ILLNESS"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.099.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="既往史"/>
+              <value xsi:type="ST">否认糖尿病史，否认高血压病史，否认肝炎病史，否认结核病史，否认其他病史，无药物、食物过敏史。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29545-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="PHYSICAL EXAMINATION"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.10.258.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="体格检查"/>
+              <value xsi:type="ST">神志清，精神可，皮肤巩膜无黄染，全身浅表淋巴结未触及，咽无充血，扁桃体无肿大，两肺呼吸音清，未闻及干湿性啰音，心率72次/分，律齐，各瓣膜区未及病理性杂音，腹软，无压痛及反跳痛，双下肢无浮肿，NS(-)。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="30954-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="STUDIES SUMMARY"/>
+          <text/>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE04.30.010.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="辅助检查项目"/>
+                  <value xsi:type="ST">NA</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE04.30.009.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="辅助检查结果"/>
+                  <value xsi:type="ST">NA</value>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.196.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="初诊标志代码"/>
+              <value code="2" codeSystem="2.16.156.10011.2.3.2.39" codeSystemName="初诊标志代码表" displayName="复诊" xsi:type="CD"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.028.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中医“四诊”观察结果"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="诊断名称"/>
+                  <value xsi:type="ST">肺气肿</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="诊断代码"/>
+                  <value code="J43.900" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="肺气肿" xsi:type="CD"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="诊断名称"/>
+                  <value xsi:type="ST">肺结节病</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="诊断代码"/>
+                  <value code="D86.000" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="肺结节病" xsi:type="CD"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="诊断名称"/>
+                  <value xsi:type="ST">慢性胃炎</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="诊断代码"/>
+                  <value code="K29.500" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="慢性胃炎" xsi:type="CD"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="诊断名称"/>
+                  <value xsi:type="ST">支气管炎</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="诊断代码"/>
+                  <value code="J40.x00" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="支气管炎" xsi:type="CD"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中医病名名称">
+                    <qualifier>
+                      <name displayName="中医病名名称"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">其他证候类术语</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中医病名代码">
+                    <qualifier>
+                      <name displayName="中医病名代码"/>
+                    </qualifier>
+                  </code>
+                  <value code="B09." codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)" displayName="其他证候类术语" xsi:type="CD"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中医病名名称">
+                    <qualifier>
+                      <name displayName="中医病名名称"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">其他证候类术语</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中医病名代码">
+                    <qualifier>
+                      <name displayName="中医病名代码"/>
+                    </qualifier>
+                  </code>
+                  <value code="B09." codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)" displayName="其他证候类术语" xsi:type="CD"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中医证侯名称">
+                    <qualifier>
+                      <name displayName="中医证侯名称"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">其他证候类术语</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中医证侯代码">
+                    <qualifier>
+                      <name displayName="中医证侯代码"/>
+                    </qualifier>
+                  </code>
+                  <value code="B09." codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)" displayName="其他证候类术语" xsi:type="CD"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.172.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中医证侯名称">
+                    <qualifier>
+                      <name displayName="中医证侯名称"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">其他证候类术语</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.130.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="中医证侯代码">
+                    <qualifier>
+                      <name displayName="中医证侯代码"/>
+                    </qualifier>
+                  </code>
+                  <value code="B09." codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)" displayName="其他证候类术语" xsi:type="CD"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="18776-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="TREATMENT PLAN"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.132.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="辨证依据"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.300.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="治则治法"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="46209-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Provider Orders"/>
+          <text/>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">雷贝拉唑钠肠溶片</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">乙酰半胱氨酸泡腾片</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="99" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="其他医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">中医门诊诊查费加收</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">蜜麻黄</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">燀苦杏仁</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">炙甘草</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">生石膏</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">射干</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">酒地龙</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">桔梗</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">桑白皮</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">茯苓</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">陈皮</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">姜半夏（浙）</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">熟大黄</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">干鱼腥草</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">瓜蒌皮</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">蜜麸僵蚕</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">白芷</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">党参</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">芦根</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">炒芥子颗粒</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目类型"/>
+                  <value code="01" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表" displayName="药品类医嘱" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱项目内容"/>
+                  <effectiveTime>
+                    <low value="20211104085849"/>
+                    <high value="20211105085849"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">炒紫苏子颗粒</value>
+                  <performer>
+                    <time value="20211104085849"/>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱执行者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+                  <author>
+                    <time value="20211104085849"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>杨武贵</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>中医科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211104085849"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>杨武贵</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="19000101000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.179.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱备注信息"/>
+                      <value xsi:type="ST">NA</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医嘱执行状态"/>
+                      <value xsi:type="ST">正常</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

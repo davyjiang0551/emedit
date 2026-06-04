@@ -1,0 +1,207 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.71"/>
+  <id root="2.16.156.10011.1.1" extension="6081f48d22594d579c65"/>
+  <code code="C0051" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>死亡病例讨论记录</title>
+  <effectiveTime value="20220610104705"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.12" extension="0275049"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="330***********8121"/>
+        <name>叶**</name>
+        <administrativeGenderCode code="2" displayName="女性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <age value="70" unit="岁"/>
+      </patient>
+      <providerOrganization classCode="ORG" determinerCode="INSTANCE">
+        <asOrganizationPartOf classCode="PART">
+          <effectiveTime value="20220113103000"/>
+          <wholeOrganization>
+            <addr>内科</addr>
+          </wholeOrganization>
+        </asOrganizationPartOf>
+      </providerOrganization>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20220113102956"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0797"/>
+      <assignedPerson>
+        <name>陈安托</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <authenticator>
+    <time value="20220113102956"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0191        "/>
+      <code displayName="主任医师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>董成俊</name>
+        <professionalTechnicalPosition>
+          <professionaltechnicalpositionCode code="2" displayName="副高" codeSystem="2.16.156.10011.2.3.1.209" codeSystemName="专业技术职务类别代码表"/>
+        </professionalTechnicalPosition>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time value="20220113102956"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0797        "/>
+      <code displayName="主治医师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>陈安托</name>
+        <professionalTechnicalPosition>
+          <professionaltechnicalpositionCode code="4" displayName="师级/助理" codeSystem="2.16.156.10011.2.3.1.209" codeSystemName="专业技术职务类别代码表"/>
+        </professionalTechnicalPosition>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time value="20220113102956"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0797        "/>
+      <code displayName="住院医师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>陈安托</name>
+        <professionalTechnicalPosition>
+          <professionaltechnicalpositionCode code="4" displayName="师级/助理" codeSystem="2.16.156.10011.2.3.1.209" codeSystemName="专业技术职务类别代码表"/>
+        </professionalTechnicalPosition>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <participant typeCode="CON">
+    <associatedEntity classCode="ECON">
+      <associatedPerson>
+        <name>谷文浩主治医师,陈安托执业医师,王瑶瑶执业医师,刘伊婷执业医师,薛城</name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+  <participant typeCode="ORG">
+    <associatedEntity classCode="ECON">
+      <id root="2.16.156.10011.1.4" extension="董成俊"/>
+      <code displayName="主持人"/>
+      <associatedPerson>
+        <name>董成俊</name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <effectiveTime/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization>
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="18"/>
+                <name>18床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="01"/>
+                    <name>01房</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2401    "/>
+                        <name>内科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1005    "/>
+                            <name>内科病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code displayName="死亡原因"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="直接死亡原因名称"/>
+              <value xsi:type="ST">呼吸心跳骤停</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.021.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="直接死亡原因编码"/>
+                  <value xsi:type="CD" code="I46.901" displayName="呼吸心跳骤停" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" displayName="Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="死亡诊断名称"/>
+              <value xsi:type="ST">导管相关性感染</value>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.021.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="死亡诊断编码"/>
+                  <value xsi:type="CD" code="T85.703" displayName="导管相关性感染" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="DE06.00.181.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="死亡讨论记录"/>
+          <text>陈安托医师汇报病史：患者老年女性，既往慢性肾功能不全尿毒症期、高血压、糖尿病、脑梗死等病史，此次因“发热3天，意识改变1天。”入院。查体：T 38.9℃，P 86次/分，R 20次/分，BP 134/55mmHg。神志嗜睡，精神软，呼吸平顺，皮肤巩膜无黄染，全身浅表淋巴结无肿大，双侧瞳孔等大等圆，约3mm大小，对光反射灵敏，颈软，无抵抗，颈静脉无怒张，两肺呼吸音清，未闻及干湿性啰音，心率86次/分，律齐，各瓣膜区未闻及病理性杂音，腹软，腹部查体不满意。肠鸣音4次/分，双下肢无水肿，肌力肌张力查体不配合，NS（-）。2022-01-12血气分析：体温 38.7℃，给氧量 0.61mmHg，酸碱度 7.20，二氧化碳分压 32.4mmHg，总二氧化碳 13.5mmol/L，氧分压 92.4mmHg，氧饱和度 95.1%，乳酸 16.07mmol/L，实际碳酸氢根 12.5mmol/L，细胞外液碱剩余 -15.6mmol/L，碱剩余 -14.4mmol/L，钾 6.20mmol/L，钠 137mmol/L，氯 103.0mmol/L，离子钙 1.13mmol/L，糖 15.9mmol/L，肌酐 525umol/L，总血红蛋白 72g/L，细胞压积 21.0%。急诊肌钙蛋白Ⅰ 22.009ng/ml。血常规+C反应蛋：白细胞计数 35.51*10^9/L，中性粒细胞百分比 77.9%，淋巴细胞百分比 16.4%，红细胞计数 1.12*10^12/L，血红蛋白 37g/L，红细胞压积 11.2%，血小板 247*10^9/L，C反应蛋白 276.64mg/L。急诊肾功能,急诊肝功能,急诊电解质,急诊葡萄糖：急诊葡萄糖 14.78mmol/L，急诊谷丙转氨酶 970U/L，急诊尿素 16.5mmol/L，急诊肌酐 594umol/L，钾 6.35mmol/L，钠 142mmol/L，氯 96.9mmol/L，钙 2.40mmol/L。急诊凝血功能检查+D-二聚体：凝血酶原时间 23.6秒，国际标准化比值 2.04，纤维蛋白原测定 6.30g/L，活化部分凝血活酶时间 》Max秒，凝血酶时间 》Max秒，D-二聚体 19.74mg/L，凝血酶原时间对照 13.3秒，活化部分凝血活酶时间对照 35.0秒。患者17：17时突发意识丧失，呼之无应答，心电监护提示无心电反应，氧饱和度、血压不能测出，查体颈动脉搏动消失，双侧瞳孔散大，遂即刻予开通气道，胸外按压，麻醉科急会诊行气管插管后球囊辅助通气，持续间隔3分钟肾上腺素1mg 静推，另碳酸氢钠针、电除颤等抢救措施，经积极抢救无效，于18：30宣布死亡。 讨论目的：讨论死亡原因。 讨论发言：刘伊婷医师发言：结合患者既往病史，“1.感染性发热 导管相关性感染？2.慢性肾功能不全尿毒症期 血液透析状态 继发性甲状旁腺功能亢进 肾性贫血；3.高血压；4.糖尿病；5.脑梗死个人史等诊断明确，来院时神志嗜睡，后突发心跳呼吸骤停，需考虑患者本身尿毒症，严重高钾血症等电解质</text>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="DE06.00.018.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="主持人总结意见"/>
+          <text>董成俊科主任总结发言：听取病史汇报，结合各医师意见，同意目前此例死亡直接原因考虑：恶性心律失常、急性脑血管意外、消化道大出血等可能，患者心脏停搏与呼吸骤停同时发生，首先考虑中枢性原因，然患者已死亡，无影像学依据。故现死亡诊断考虑：1.呼吸心跳骤停；2.感染性发热 导管相关性感染？3.慢性肾功能不全尿毒症期 血液透析状态 继发性甲状旁腺功能亢进 肾性贫血；4.高血压；5.糖尿病；6.脑梗死个人史。</text>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

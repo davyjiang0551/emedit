@@ -1,0 +1,187 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.59"/>
+  <id root="2.16.156.10011.1.1" extension="6f97756697204e61b801"/>
+  <code code="C0039" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>上级医师查房记录</title>
+  <effectiveTime value="20220610102748"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.12" extension="0275580"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="522***********4010"/>
+        <name>周**</name>
+        <administrativeGenderCode code="1" displayName="男性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <birthTime value="19770805"/>
+        <age value="44" unit="岁"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20220310083500"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0144"/>
+      <assignedPerson>
+        <name>黄顺利</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <legalAuthenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="2002/0144"/>
+      <code displayName="主任医师签名"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>主治医师/黄顺利</name>
+      </assignedPerson>
+    </assignedEntity>
+  </legalAuthenticator>
+  <authenticator>
+    <time xsi:type="TS" value="20220310083500"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0144"/>
+      <code displayName="记录人签名"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>黄顺利</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="2002/0144"/>
+      <code displayName="主治医师签名"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>主治医师/黄顺利</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <effectiveTime xsi:type="IVL_TS" value="20220310083500"/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization classCode="ORG" determinerCode="INSTANCE">
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="29"/>
+                <name>29床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-12B11"/>
+                    <name>1-12B11房</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2701    "/>
+                        <name>骨科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1008    "/>
+                            <name>骨科病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="51848-0" displayName="Assessment note" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.181.00" displayName="查房记录" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">入院后第二天，欧高平副主任医师及黄顺利主治医师查房。患者诉右踝部、右足、头部的疼痛，较昨日稍减轻，伴右踝活动不便，无麻木，无头晕，无胸痛腹痛，无恶心呕吐，一般情况正常。查体：颈软，无抵抗，双瞳孔等大等圆，对光反射灵敏，心肺腹无殊；头部可见一长约4cm伤口，已缝合，右踝关右足肿胀明显，未见皮肤破裂出血，压痛存在，可及骨擦音，右踝关节右足活动障碍，右足血运感觉正常，右足背动脉搏动存在，腰部软组织稍肿胀，可及压痛，其余查体未见异常。辅助检查：尿常规：尿比重 1.039，尿隐血 +-，红细胞 15.5/ul；大便常规：正常；血生化：肌酸激酶 332U/L，考虑损伤引起；乙肝两岁半：乙型肝炎病毒表面抗体、乙型肝炎病毒e抗体、乙型肝炎病毒核心抗体 阳性，余阴性；心电图：正常心电图：头部MRI:大枕大池,左侧额部磁敏感异物存在,左侧额顶部头皮软组织水肿。欧高平、黄顺利医师分析示，现患者上述诊断明确，左侧额部磁敏感异物存在，首先考虑头发上的血凝块，但也不排除伤口异物，故予嘱行头颅CT复查。患者右外踝肿胀明显，今予加用持续灯烤。踝关节损伤的分型最常采用的是AO分型和Lauge-Hansen分型。AO分型根据外侧骨韧带复合体的损伤水平分为Ａ、Ｂ、Ｃ三型。Lauge-Hansen分型根据损伤机制分为旋后-外旋型、旋前-外旋型、旋后-内收型、旋前-外展型。二者均有一定的实用性，但都过于复杂不适合临床广泛使用。影像学检查，标准的X线检查包括前后位像、侧位像及踝穴像。踝穴像或真正的踝关节正位像是指拍片时踝关节内旋20°。阅片时要注意三角韧带及其深层的情况，腓骨为旋前型骨折时，提示三角韧带撕裂的可能，此时需要拍摄应力位像。要注意的还有，存在内踝韧带复合体损伤而无外踝骨折时，应拍摄腓骨全长像，确定有无腓骨高位骨折。还要注意识别其他相关损伤：Tillaux-Chaput骨折即下胫腓前韧带撕脱造成的胫骨前结节撕脱骨折；Wagstaffe骨折或Le Fort骨折即下胫腓前韧带撕造成的腓骨前结节撕脱骨折；Volmann骨折即下胫腓后韧带撕脱造成的胫骨后结节撕脱骨折。现继续目前治疗，观察患者病情变化。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" displayName="Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.28.00" displayName="中医“四诊”结果" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10160-0" displayName="HISTORY OF MEDICATION USE" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE08.50.047.00" displayName="中药煎煮方法" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.136.00" displayName="中药用药方法" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="18776-5" displayName="TREATMENT PLAN" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="INT">
+              <code code="DE05.01.025.00" displayName="诊疗计划" codeSystem="2.16.156.10011.2.2.1"/>
+              <value xsi:type="ST">无</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.131.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="辩证论治"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

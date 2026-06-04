@@ -1,0 +1,145 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId extension="POCD_MT000040" root="2.16.840.1.113883.1.3"/>
+  <templateId root="2.16.156.10011.2.1.1.21"/>
+  <id extension="b422f8c2635f474dad3c" root="2.16.156.10011.1.1"/>
+  <code code="C0001" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>病历概要</title>
+  <effectiveTime value="20220610104705"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget contextControlCode="OP" typeCode="RCT">
+    <patientRole classCode="PAT">
+      <id extension="$VW_HLHT_BLGY_HZJBXX.jkdabh" root="2.16.156.10011.1.2"/>
+      <id extension="$VW_HLHT_BLGY_HZJBXX.jkkh" root="2.16.156.10011.1.19"/>
+      <addr use="H">
+        <houseNumber>$VW_HLHT_BLGY_HZJBXX.dzmphm</houseNumber>
+        <streetName>$VW_HLHT_BLGY_HZJBXX.dzc</streetName>
+        <township>$VW_HLHT_BLGY_HZJBXX.dzxz</township>
+        <county>$VW_HLHT_BLGY_HZJBXX.dzx</county>
+        <city>$VW_HLHT_BLGY_HZJBXX.dzsq</city>
+        <state>$VW_HLHT_BLGY_HZJBXX.dzsf</state>
+      </addr>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id extension="$VW_HLHT_BLGY_HZJBXX.sfzhm" root="2.16.156.10011.1.3"/>
+        <name>$VW_HLHT_BLGY_HZJBXX.hzxm</name>
+        <administrativeGenderCode code="$VW_HLHT_BLGY_HZJBXX.xbdm" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)" displayName="$VW_HLHT_BLGY_HZJBXX.xbmc"/>
+        <birthTime value="$VW_HLHT_BLGY_HZJBXX.csrq$"/>
+        <maritalStatusCode code="$VW_HLHT_BLGY_HZJBXX.hyzkdm" codeSystem="2.16.156.10011.2.3.3.5" codeSystemName="婚姻状况代码表(GB/T 2261.2)" displayName="$VW_HLHT_BLGY_HZJBXX.hyzkmc"/>
+        <ethnicGroupCode code="$VW_HLHT_BLGY_HZJBXX.mz" codeSystem="2.16.156.10011.2.3.3.3" codeSystemName="民族类别代码表(GB 3304)" displayName="$VW_HLHT_BLGY_HZJBXX.mzmc"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author contextControlCode="OP" typeCode="AUT">
+    <time value="$VW_HLHT_BLGY_HZJBXX.jdrqsj$"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id extension="$VW_HLHT_BLGY_HZJBXX.jdzdm" root="2.16.156.10011.1.7"/>
+      <assignedPerson>
+        <name>$VW_HLHT_BLGY_HZJBXX.jdzxm</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id extension="33030200-2" root="2.16.156.10011.1.5"/>
+        <name>$VW_HLHT_BLGY_HZJBXX.jdzzjgmc</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <participant typeCode="NOT">
+    <associatedEntity classCode="ECON">
+      <code/>
+    </associatedEntity>
+  </participant>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="10157-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HISTORY OF FAMILY MEMBER DISEASES"/>
+          <text/>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code displayName="卫生事件"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE08.10.026.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医疗机构科室名称"/>
+              <value xsi:type="ST">$VW_HLHT_BLGY_WSSJZY.ksmc</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.01.060.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="患者类型代码"/>
+              <value code="$VW_HLHT_BLGY_WSSJZY.hzlxdm" codeSystem="2.16.156.10011.2.3.1.271" codeSystemName="患者类型代码表" displayName="$VW_HLHT_BLGY_WSSJZY.hzlxmc" xsi:type="CD"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE01.00.010.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="门（急）诊号"/>
+              <value xsi:type="ST">$VW_HLHT_BLGY_WSSJZY.mjzh</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.251.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="其他医学处置"/>
+              <value xsi:type="ST">$VW_HLHT_BLGY_WSSJZY.qtyxcz</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.01.039.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="责任医师姓名"/>
+              <value xsi:type="ST">$VW_HLHT_BLGY_WSSJZY.zrys</value>
+            </observation>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE02.01.044.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医疗保险类别代码"/>
+                  <value code="$VW_HLHT_BLGY_HZJBXX.yblbdm" codeSystem="2.16.156.10011.2.3.1.248" codeSystemName="医疗保险类别代码表" displayName="$VW_HLHT_BLGY_HZJBXX.yblbmc" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE07.00.007.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医疗付费方式代码"/>
+                  <value code="02" codeSystem="2.16.156.10011.2.3.1.269" codeSystemName="医疗付费方式代码表" displayName="城镇居民基本医疗保险" xsi:type="CD"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE07.00.004.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="门诊费用金额"/>
+                  <value currency="元" value="0.00" xsi:type="MO"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE07.00.010.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="住院费用金额"/>
+                  <value currency="元" value="1583.15" xsi:type="MO"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE07.00.001.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="个人承担费用金额"/>
+                  <value currency="元" value="347.40" xsi:type="MO"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

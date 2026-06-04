@@ -1,0 +1,3375 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.52"/>
+  <id root="2.16.156.10011.1.1" extension="9bb7ce7ae27446c2aca4"/>
+  <code code="C0032" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>住院病案首页</title>
+  <effectiveTime value="20220610102707"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.19" extension="NA"/>
+      <id root="2.16.156.10011.1.12" extension="0274936"/>
+      <id root="2.16.156.10011.1.13" extension="0274936"/>
+      <addr use="H">
+        <houseNumber>鹿城区</houseNumber>
+        <streetName>鹿城区</streetName>
+        <township>鹿城区</township>
+        <county>龙泉市</county>
+        <city>丽水市</city>
+        <state>浙江省</state>
+        <postalCode>323700</postalCode>
+      </addr>
+      <telecom value="13958750909"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="332***********0031"/>
+        <name>王**</name>
+        <administrativeGenderCode code="1" displayName="男性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <birthTime value="19301231"/>
+        <maritalStatusCode code="40" displayName="离婚" codeSystem="2.16.156.10011.2.3.3.5" codeSystemName="婚姻状况代码表(GB/T 2261.2)"/>
+        <ethnicGroupCode code="01" displayName="汉族" codeSystem="2.16.156.10011.2.3.3.3" codeSystemName="民族类别代码表(GB 3304)"/>
+        <birthplace>
+          <place classCode="PLC" determinerCode="INSTANCE">
+            <addr>
+              <county>龙泉市</county>
+              <city>丽水市</city>
+              <state>浙江省</state>
+              <postalCode>323700</postalCode>
+            </addr>
+          </place>
+        </birthplace>
+        <nationality code="156" displayName="中国" codeSystem="2.16.156.10011.2.3.3.1" codeSystemName="世界各国和地区名称代码(GB/T 2659)"/>
+        <age value="91" unit="岁"/>
+        <employerOrganization>
+          <name>NA</name>
+          <telecom value="无"/>
+          <addr use="WP">
+            <houseNumber>NA</houseNumber>
+            <streetName>无</streetName>
+            <township>无</township>
+            <county>NA</county>
+            <city>NA</city>
+            <state>NA</state>
+            <postalCode>430000</postalCode>
+          </addr>
+        </employerOrganization>
+        <household>
+          <place classCode="PLC" determinerCode="INSTANCE">
+            <addr>
+              <houseNumber>西街城北中山路127号</houseNumber>
+              <streetName>西街城北中山路127号</streetName>
+              <township>西街城北中山路127号</township>
+              <county>龙泉市</county>
+              <city>丽水市</city>
+              <state>浙江省</state>
+              <postalCode>323700</postalCode>
+            </addr>
+          </place>
+        </household>
+        <nativePlace>
+          <place classCode="PLC" determinerCode="INSTANCE">
+            <addr>
+              <city>丽水市</city>
+              <state>浙江省</state>
+            </addr>
+          </place>
+        </nativePlace>
+        <occupation>
+          <occupationCode code="80" displayName="退(离)休人员" codeSystem="2.16.156.10011.2.3.3.13" codeSystemName="从业状况(个人身体)代码表(GB/T 2261.4)"/>
+        </occupation>
+      </patient>
+      <providerOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </providerOrganization>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="ba02*1"/>
+      <assignedPerson>
+        <name>苏静</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <legalAuthenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="000         "/>
+      <code displayName="科主任"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>--</name>
+      </assignedPerson>
+    </assignedEntity>
+  </legalAuthenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="000         "/>
+      <code displayName="主任(副主任)医师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>--</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0142        "/>
+      <code displayName="主治医师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>翁贤君</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0553        "/>
+      <code displayName="住院医师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>周超凡</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="3005*18"/>
+      <code displayName="责任护士"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>徐佰军</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="NA"/>
+      <code displayName="进修医师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>NA</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="NA"/>
+      <code displayName="实习医师"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>NA</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="ba02*1"/>
+      <code displayName="编码员"/>
+      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>苏静</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <participant typeCode="NOT">
+    <associatedEntity classCode="ECON">
+      <code code="2" displayName="子" codeSystem="2.16.156.10011.2.3.3.8" codeSystemName="家庭关系代码表(GB/T 4761)"/>
+      <addr use="H">
+        <houseNumber>NA</houseNumber>
+        <streetName>NA</streetName>
+        <township>NA</township>
+        <county>NA</county>
+        <city>NA</city>
+        <state>NA</state>
+        <postalCode>430000</postalCode>
+      </addr>
+      <telecom use="H" value="13958750909"/>
+      <associatedPerson classCode="PSN" determinerCode="INSTANCE">
+        <name>王松</name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf typeCode="COMP">
+    <encompassingEncounter classCode="ENC" moodCode="EVN">
+      <code code="1" displayName="门诊" codeSystem="2.16.156.10011.2.3.1.270" codeSystemName="入院途径代码表"/>
+      <effectiveTime>
+        <low value="20211231091800"/>
+        <high value="20220217135416"/>
+      </effectiveTime>
+      <location typeCode="LOC">
+        <healthCareFacility classCode="SDLOC">
+          <serviceProviderOrganization classCode="ORG" determinerCode="INSTANCE">
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.21" extension="1-14B08病"/>
+                <name>1-14B08病</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.26" extension="2901       "/>
+                    <name>成人康复</name>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="8716-3" displayName="VITAL SIGNS" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.10.019.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="入院体重">
+                <qualifier>
+                  <name displayName="新生儿入院体重"/>
+                </qualifier>
+              </code>
+              <value xsi:type="PQ" value="10" unit="g"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.10.019.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出生体重">
+                <qualifier>
+                  <name displayName="新生儿出生体重"/>
+                </qualifier>
+              </code>
+              <value xsi:type="PQ" value="10" unit="g"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" displayName="Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="门（急）诊诊断名称">
+                    <qualifier>
+                      <name displayName="门（急）诊诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">运动障碍</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="门（急）诊诊断疾病编码">
+                    <qualifier>
+                      <name displayName="门（急）诊诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="G24.902" displayName="运动障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="门（急）诊诊断名称">
+                    <qualifier>
+                      <name displayName="门（急）诊诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">运动障碍</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="门（急）诊诊断疾病编码">
+                    <qualifier>
+                      <name displayName="门（急）诊诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="G24.902" displayName="运动障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">吸入性肺炎</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J69.001" displayName="吸入性肺炎" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">吸入性肺炎</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J69.001" displayName="吸入性肺炎" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">肠梗阻</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="K56.700" displayName="肠梗阻" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">肠梗阻</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="K56.700" displayName="肠梗阻" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">低蛋白血症</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="E77.801" displayName="低蛋白血症" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">低蛋白血症</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="E77.801" displayName="低蛋白血症" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">心力衰竭</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I50.900" displayName="心力衰竭" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">心力衰竭</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I50.900" displayName="心力衰竭" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">脑出血后遗症</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I69.102" displayName="脑出血后遗症" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">脑出血后遗症</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I69.102" displayName="脑出血后遗症" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">运动障碍</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="G24.902" displayName="运动障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">运动障碍</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="G24.902" displayName="运动障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">特发性(原发性)高血压</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I10.x00" displayName="特发性(原发性)高血压" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">特发性(原发性)高血压</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I10.x00" displayName="特发性(原发性)高血压" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">陈旧性肺结核</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B90.902" displayName="陈旧性肺结核" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">陈旧性肺结核</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B90.902" displayName="陈旧性肺结核" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">脑损害和功能障碍及躯体疾病引起的其他特指的精神障碍</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="F06.800" displayName="脑损害和功能障碍及躯体疾病引起的其他特指的精神障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">脑损害和功能障碍及躯体疾病引起的其他特指的精神障碍</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="F06.800" displayName="脑损害和功能障碍及躯体疾病引起的其他特指的精神障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">吞咽困难</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="R13.x00" displayName="吞咽困难" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">吞咽困难</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="R13.x00" displayName="吞咽困难" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">全身性的动脉粥样硬化</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">全身性的动脉粥样硬化</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">肺部感染</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J98.414" displayName="肺部感染" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">肺部感染</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J98.414" displayName="肺部感染" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">呼吸衰竭，未特指</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J96.900" displayName="呼吸衰竭，未特指" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">呼吸衰竭，未特指</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J96.900" displayName="呼吸衰竭，未特指" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">慢性阻塞性肺病</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J44.900" displayName="慢性阻塞性肺病" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">慢性阻塞性肺病</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J44.900" displayName="慢性阻塞性肺病" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">前列腺增生</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="N40.x00" displayName="前列腺增生" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">前列腺增生</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="N40.x00" displayName="前列腺增生" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">白内障术后玻璃体综合征</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="H59.001" displayName="白内障术后玻璃体综合征" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">白内障术后玻璃体综合征</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="H59.001" displayName="白内障术后玻璃体综合征" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">泌尿道感染</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="N39.000" displayName="泌尿道感染" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <id root="2.16.156.10011.1.8" extension="0274936"/>
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病名称">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="ST">泌尿道感染</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病理诊断-疾病编码">
+                    <qualifier>
+                      <name displayName="病理诊断"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="N39.000" displayName="泌尿道感染" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="11450-4" displayName="PROBLEM LIST" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.119.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="住院者疾病状态代码"/>
+              <value xsi:type="CD" code="3" codeSystem="2.16.156.10011.2.3.1.100" codeSystemName="住院者疾病状态代码表" displayName="一般"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.152.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="损伤中毒的外部原因"/>
+              <value xsi:type="ST">损伤</value>
+              <entryRelationship typeCode="REFR" negationInd="false">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.078.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="损伤中毒的外部原因-疾病编码"/>
+                  <value xsi:type="CD" code="T14.900" displayName="损伤" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry typeCode="COMP">
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <code displayName="颅脑损伤患者入院前昏迷时间"/>
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.138.01" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="颅脑损伤患者入院前昏迷时间-d"/>
+                  <value xsi:type="PQ" unit="d" value="0"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.138.02" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="颅脑损伤患者入院前昏迷时间-h"/>
+                  <value xsi:type="PQ" unit="h" value="0"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.138.03" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="颅脑损伤患者入院前昏迷时间-min"/>
+                  <value xsi:type="PQ" unit="min" value="0"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry typeCode="COMP">
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <code displayName="颅脑损伤患者入院后昏迷时间"/>
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.138.01" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="颅脑损伤患者入院后昏迷时间-d"/>
+                  <value xsi:type="PQ" unit="d" value="0"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.138.02" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="颅脑损伤患者入院后昏迷时间-h"/>
+                  <value xsi:type="PQ" unit="h" value="0"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.138.03" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="颅脑损伤患者入院后昏迷时间-min"/>
+                  <value xsi:type="PQ" unit="min" value="0"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="42349-1" displayName="REASON FOR REFERRAL" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code/>
+              <author>
+                <time/>
+                <assignedAuthor>
+                  <id/>
+                  <representedOrganization>
+                    <name>NA</name>
+                  </representedOrganization>
+                </assignedAuthor>
+              </author>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="11535-2" displayName="HOSPITAL DISCHARGE DX" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-主要诊断名称">
+                    <qualifier>
+                      <name displayName="主要诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">吸入性肺炎</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-主要诊断疾病编码">
+                    <qualifier>
+                      <name displayName="主要诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J69.001" displayName="吸入性肺炎" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-主要诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="主要诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="4" displayName="无" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-主要诊断名称">
+                    <qualifier>
+                      <name displayName="主要诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">吸入性肺炎</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-主要诊断疾病编码">
+                    <qualifier>
+                      <name displayName="主要诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J69.001" displayName="吸入性肺炎" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-主要诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="主要诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="4" displayName="无" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">肠梗阻</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="K56.700" displayName="肠梗阻" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="4" displayName="无" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">肠梗阻</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="K56.700" displayName="肠梗阻" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="4" displayName="无" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">低蛋白血症</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="E77.801" displayName="低蛋白血症" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="3" displayName="情况不明" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">低蛋白血症</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="E77.801" displayName="低蛋白血症" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="3" displayName="情况不明" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">心力衰竭</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I50.900" displayName="心力衰竭" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="4" displayName="无" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">心力衰竭</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I50.900" displayName="心力衰竭" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="4" displayName="无" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">脑出血后遗症</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I69.102" displayName="脑出血后遗症" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">脑出血后遗症</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I69.102" displayName="脑出血后遗症" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">运动障碍</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="G24.902" displayName="运动障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">运动障碍</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="G24.902" displayName="运动障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">特发性(原发性)高血压</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I10.x00" displayName="特发性(原发性)高血压" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">特发性(原发性)高血压</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I10.x00" displayName="特发性(原发性)高血压" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">陈旧性肺结核</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B90.902" displayName="陈旧性肺结核" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">陈旧性肺结核</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="B90.902" displayName="陈旧性肺结核" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">脑损害和功能障碍及躯体疾病引起的其他特指的精神障碍</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="F06.800" displayName="脑损害和功能障碍及躯体疾病引起的其他特指的精神障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">脑损害和功能障碍及躯体疾病引起的其他特指的精神障碍</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="F06.800" displayName="脑损害和功能障碍及躯体疾病引起的其他特指的精神障碍" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">吞咽困难</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="R13.x00" displayName="吞咽困难" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">吞咽困难</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="R13.x00" displayName="吞咽困难" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">全身性的动脉粥样硬化</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">全身性的动脉粥样硬化</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="I70.900" displayName="全身性的动脉粥样硬化" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">肺部感染</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J98.414" displayName="肺部感染" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="3" displayName="情况不明" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">肺部感染</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J98.414" displayName="肺部感染" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="3" displayName="情况不明" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">呼吸衰竭，未特指</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J96.900" displayName="呼吸衰竭，未特指" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="4" displayName="无" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">呼吸衰竭，未特指</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J96.900" displayName="呼吸衰竭，未特指" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="4" displayName="无" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">慢性阻塞性肺病</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J44.900" displayName="慢性阻塞性肺病" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">慢性阻塞性肺病</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="J44.900" displayName="慢性阻塞性肺病" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">前列腺增生</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="N40.x00" displayName="前列腺增生" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">前列腺增生</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="N40.x00" displayName="前列腺增生" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">白内障术后玻璃体综合征</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="H59.001" displayName="白内障术后玻璃体综合征" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">白内障术后玻璃体综合征</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="H59.001" displayName="白内障术后玻璃体综合征" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="1" displayName="有" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">泌尿道感染</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="N39.000" displayName="泌尿道感染" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="4" displayName="无" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.025.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断名称">
+                    <qualifier>
+                      <name displayName="其他诊断名称"/>
+                    </qualifier>
+                  </code>
+                  <effectiveTime value="19000101000000"/>
+                  <value xsi:type="ST">泌尿道感染</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断疾病编码">
+                    <qualifier>
+                      <name displayName="其他诊断疾病编码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="N39.000" displayName="泌尿道感染" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE09.00.104.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院诊断-其他诊断入院病情代码">
+                    <qualifier>
+                      <name displayName="其他诊断入院病情代码"/>
+                    </qualifier>
+                  </code>
+                  <value xsi:type="CD" code="4" displayName="无" codeSystem="2.16.156.10011.2.3.1.253" codeSystemName="入院病情代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.223.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="离院方式"/>
+              <value xsi:type="CD" code="1" displayName="医嘱离院" codeSystem="2.16.156.10011.2.3.1.265" codeSystemName="离院方式代码表"/>
+              <entryRelationship typeCode="COMP" negationInd="false">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE08.10.013.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="拟接受医疗机构名称"/>
+                  <value xsi:type="ST">NA</value>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="48765-2" displayName="Allergies, adverse reactions, alerts" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry typeCode="DRIV">
+            <act classCode="ACT" moodCode="EVN">
+              <code nullFlavor="NA"/>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE02.10.023.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+                  <value xsi:type="BL" value="false"/>
+                  <participant typeCode="CSM">
+                    <participantRole classCode="MANU">
+                      <playingEntity classCode="MMAT">
+                        <code code="DE02.10.022.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="过敏药物"/>
+                        <desc xsi:type="ST"/>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry typeCode="DRIV">
+            <act classCode="ACT" moodCode="EVN">
+              <code nullFlavor="NA"/>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE02.10.023.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+                  <value xsi:type="BL" value="false"/>
+                  <participant typeCode="CSM">
+                    <participantRole classCode="MANU">
+                      <playingEntity classCode="MMAT">
+                        <code code="DE02.10.022.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="过敏药物"/>
+                        <desc xsi:type="ST"/>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="30954-2" displayName="STUDIES SUMMARY" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry typeCode="COMP">
+            <organizer classCode="BATTERY" moodCode="EVN">
+              <statusCode/>
+              <component typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE04.50.001.00" codeSystem="2.16.156.10011.2.2.1" displayName="ABO血型代码" codeSystemName="卫生信息数据元目录"/>
+                  <value xsi:type="CD" code="5" displayName="不详" codeSystem="2.16.156.10011.2.3.1.85" codeSystemName="ABO血型代码表"/>
+                </observation>
+              </component>
+              <component typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE04.50.010.00" codeSystem="2.16.156.10011.2.2.1" displayName="Rh（D）血型代码" codeSystemName="卫生信息数据元目录"/>
+                  <value xsi:type="CD" code="4" displayName="未查" codeSystem="2.16.156.10011.2.3.1.250" codeSystemName="Rh(D)血型代码表"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="47519-4" displayName="HISTORY OF PROCEDURES" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <procedure classCode="PROC" moodCode="EVN">
+              <code code="38.9304" displayName="股静脉穿刺置管术" codeSystem="2.16.156.10011.2.3.3.12" codeSystemName="手术(操作)代码表(ICD-9-CM)"/>
+              <statusCode/>
+              <effectiveTime value="20220214000000"/>
+              <performer>
+                <assignedEntity>
+                  <id root="2.16.156.10011.1.4" extension="0553        "/>
+                  <assignedPerson>
+                    <name>周超凡</name>
+                  </assignedPerson>
+                </assignedEntity>
+              </performer>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第一助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第二助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.094.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术（操作）名称"/>
+                  <value xsi:type="ST">股静脉穿刺置管术</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.255.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术级别"/>
+                  <value xsi:type="CD" code="1" displayName="一级手术" codeSystem="2.16.156.10011.2.3.1.258" codeSystemName="手术级别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.257.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口类别代码"/>
+                  <value xsi:type="CD" code="1" displayName="0类切口" codeSystem="2.16.156.10011.2.3.1.256" codeSystemName="手术切口类别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.147.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口愈合等级"/>
+                  <value xsi:type="CD" code="1" displayName="甲" codeSystem="2.16.156.10011.2.3.1.257" codeSystemName="手术切口愈合等级代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.073.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="麻醉方式代码"/>
+                  <value xsi:type="CD" code="9" displayName="其他麻醉方法" codeSystem="2.16.156.10011.2.3.1.159" codeSystemName="麻醉方法代码表"/>
+                  <performer>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4" extension="NA"/>
+                      <assignedPerson>
+                        <name>NA</name>
+                      </assignedPerson>
+                    </assignedEntity>
+                  </performer>
+                </observation>
+              </entryRelationship>
+            </procedure>
+          </entry>
+          <entry>
+            <procedure classCode="PROC" moodCode="EVN">
+              <code code="38.9304" displayName="股静脉穿刺置管术" codeSystem="2.16.156.10011.2.3.3.12" codeSystemName="手术(操作)代码表(ICD-9-CM)"/>
+              <statusCode/>
+              <effectiveTime value="20220214000000"/>
+              <performer>
+                <assignedEntity>
+                  <id root="2.16.156.10011.1.4" extension="0553        "/>
+                  <assignedPerson>
+                    <name>周超凡</name>
+                  </assignedPerson>
+                </assignedEntity>
+              </performer>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第一助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第二助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.094.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术（操作）名称"/>
+                  <value xsi:type="ST">股静脉穿刺置管术</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.255.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术级别"/>
+                  <value xsi:type="CD" code="1" displayName="一级手术" codeSystem="2.16.156.10011.2.3.1.258" codeSystemName="手术级别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.257.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口类别代码"/>
+                  <value xsi:type="CD" code="1" displayName="0类切口" codeSystem="2.16.156.10011.2.3.1.256" codeSystemName="手术切口类别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.147.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口愈合等级"/>
+                  <value xsi:type="CD" code="1" displayName="甲" codeSystem="2.16.156.10011.2.3.1.257" codeSystemName="手术切口愈合等级代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.073.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="麻醉方式代码"/>
+                  <value xsi:type="CD" code="9" displayName="其他麻醉方法" codeSystem="2.16.156.10011.2.3.1.159" codeSystemName="麻醉方法代码表"/>
+                  <performer>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4" extension="NA"/>
+                      <assignedPerson>
+                        <name>NA</name>
+                      </assignedPerson>
+                    </assignedEntity>
+                  </performer>
+                </observation>
+              </entryRelationship>
+            </procedure>
+          </entry>
+          <entry>
+            <procedure classCode="PROC" moodCode="EVN">
+              <code code="93.9600" displayName="其他富氧疗法" codeSystem="2.16.156.10011.2.3.3.12" codeSystemName="手术(操作)代码表(ICD-9-CM)"/>
+              <statusCode/>
+              <effectiveTime value="20220111000000"/>
+              <performer>
+                <assignedEntity>
+                  <id root="2.16.156.10011.1.4" extension="0553        "/>
+                  <assignedPerson>
+                    <name>周超凡</name>
+                  </assignedPerson>
+                </assignedEntity>
+              </performer>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第一助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第二助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.094.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术（操作）名称"/>
+                  <value xsi:type="ST">其他富氧疗法</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.255.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术级别"/>
+                  <value xsi:type="CD" code="1" displayName="一级手术" codeSystem="2.16.156.10011.2.3.1.258" codeSystemName="手术级别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.257.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口类别代码"/>
+                  <value xsi:type="CD" code="1" displayName="0类切口" codeSystem="2.16.156.10011.2.3.1.256" codeSystemName="手术切口类别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.147.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口愈合等级"/>
+                  <value xsi:type="CD" code="1" displayName="甲" codeSystem="2.16.156.10011.2.3.1.257" codeSystemName="手术切口愈合等级代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.073.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="麻醉方式代码"/>
+                  <value xsi:type="CD" code="9" displayName="其他麻醉方法" codeSystem="2.16.156.10011.2.3.1.159" codeSystemName="麻醉方法代码表"/>
+                  <performer>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4" extension="NA"/>
+                      <assignedPerson>
+                        <name>NA</name>
+                      </assignedPerson>
+                    </assignedEntity>
+                  </performer>
+                </observation>
+              </entryRelationship>
+            </procedure>
+          </entry>
+          <entry>
+            <procedure classCode="PROC" moodCode="EVN">
+              <code code="93.9600" displayName="其他富氧疗法" codeSystem="2.16.156.10011.2.3.3.12" codeSystemName="手术(操作)代码表(ICD-9-CM)"/>
+              <statusCode/>
+              <effectiveTime value="20220111000000"/>
+              <performer>
+                <assignedEntity>
+                  <id root="2.16.156.10011.1.4" extension="0553        "/>
+                  <assignedPerson>
+                    <name>周超凡</name>
+                  </assignedPerson>
+                </assignedEntity>
+              </performer>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第一助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第二助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.094.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术（操作）名称"/>
+                  <value xsi:type="ST">其他富氧疗法</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.255.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术级别"/>
+                  <value xsi:type="CD" code="1" displayName="一级手术" codeSystem="2.16.156.10011.2.3.1.258" codeSystemName="手术级别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.257.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口类别代码"/>
+                  <value xsi:type="CD" code="1" displayName="0类切口" codeSystem="2.16.156.10011.2.3.1.256" codeSystemName="手术切口类别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.147.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口愈合等级"/>
+                  <value xsi:type="CD" code="1" displayName="甲" codeSystem="2.16.156.10011.2.3.1.257" codeSystemName="手术切口愈合等级代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.073.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="麻醉方式代码"/>
+                  <value xsi:type="CD" code="9" displayName="其他麻醉方法" codeSystem="2.16.156.10011.2.3.1.159" codeSystemName="麻醉方法代码表"/>
+                  <performer>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4" extension="NA"/>
+                      <assignedPerson>
+                        <name>NA</name>
+                      </assignedPerson>
+                    </assignedEntity>
+                  </performer>
+                </observation>
+              </entryRelationship>
+            </procedure>
+          </entry>
+          <entry>
+            <procedure classCode="PROC" moodCode="EVN">
+              <code code="89.6500" displayName="全身动脉血气测量" codeSystem="2.16.156.10011.2.3.3.12" codeSystemName="手术(操作)代码表(ICD-9-CM)"/>
+              <statusCode/>
+              <effectiveTime value="20220111000000"/>
+              <performer>
+                <assignedEntity>
+                  <id root="2.16.156.10011.1.4" extension="0553        "/>
+                  <assignedPerson>
+                    <name>周超凡</name>
+                  </assignedPerson>
+                </assignedEntity>
+              </performer>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第一助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第二助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.094.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术（操作）名称"/>
+                  <value xsi:type="ST">全身动脉血气测量</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.255.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术级别"/>
+                  <value xsi:type="CD" code="1" displayName="一级手术" codeSystem="2.16.156.10011.2.3.1.258" codeSystemName="手术级别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.257.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口类别代码"/>
+                  <value xsi:type="CD" code="1" displayName="0类切口" codeSystem="2.16.156.10011.2.3.1.256" codeSystemName="手术切口类别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.147.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口愈合等级"/>
+                  <value xsi:type="CD" code="1" displayName="甲" codeSystem="2.16.156.10011.2.3.1.257" codeSystemName="手术切口愈合等级代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.073.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="麻醉方式代码"/>
+                  <value xsi:type="CD" code="9" displayName="其他麻醉方法" codeSystem="2.16.156.10011.2.3.1.159" codeSystemName="麻醉方法代码表"/>
+                  <performer>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4" extension="NA"/>
+                      <assignedPerson>
+                        <name>NA</name>
+                      </assignedPerson>
+                    </assignedEntity>
+                  </performer>
+                </observation>
+              </entryRelationship>
+            </procedure>
+          </entry>
+          <entry>
+            <procedure classCode="PROC" moodCode="EVN">
+              <code code="89.6500" displayName="全身动脉血气测量" codeSystem="2.16.156.10011.2.3.3.12" codeSystemName="手术(操作)代码表(ICD-9-CM)"/>
+              <statusCode/>
+              <effectiveTime value="20220111000000"/>
+              <performer>
+                <assignedEntity>
+                  <id root="2.16.156.10011.1.4" extension="0553        "/>
+                  <assignedPerson>
+                    <name>周超凡</name>
+                  </assignedPerson>
+                </assignedEntity>
+              </performer>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第一助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <participant typeCode="ATND">
+                <participantRole classCode="ASSIGNED">
+                  <id root="2.16.156.10011.1.4" extension="NA"/>
+                  <code displayName="第二助手"/>
+                  <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                    <name>NA</name>
+                  </playingEntity>
+                </participantRole>
+              </participant>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.094.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术（操作）名称"/>
+                  <value xsi:type="ST">全身动脉血气测量</value>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.255.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术级别"/>
+                  <value xsi:type="CD" code="1" displayName="一级手术" codeSystem="2.16.156.10011.2.3.1.258" codeSystemName="手术级别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.257.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口类别代码"/>
+                  <value xsi:type="CD" code="1" displayName="0类切口" codeSystem="2.16.156.10011.2.3.1.256" codeSystemName="手术切口类别代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE05.10.147.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="手术切口愈合等级"/>
+                  <value xsi:type="CD" code="1" displayName="甲" codeSystem="2.16.156.10011.2.3.1.257" codeSystemName="手术切口愈合等级代码表"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.073.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="麻醉方式代码"/>
+                  <value xsi:type="CD" code="9" displayName="其他麻醉方法" codeSystem="2.16.156.10011.2.3.1.159" codeSystemName="麻醉方法代码表"/>
+                  <performer>
+                    <assignedEntity>
+                      <id root="2.16.156.10011.1.4" extension="NA"/>
+                      <assignedPerson>
+                        <name>NA</name>
+                      </assignedPerson>
+                    </assignedEntity>
+                  </performer>
+                </observation>
+              </entryRelationship>
+            </procedure>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="11336-5" codeSystem="2.16.840.1.113883.6.1" displayName="HISTORY OF HOSPITALIZATIONS" codeSystemName="LOINC"/>
+          <text/>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.090.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="住院次数"/>
+              <value xsi:type="INT" value="1"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="8648-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Hospital Course"/>
+          <text/>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.310.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="实际住院天数"/>
+              <value xsi:type="PQ" value="48" unit="天"/>
+            </observation>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <code/>
+              <author>
+                <time/>
+                <assignedAuthor>
+                  <id/>
+                  <representedOrganization>
+                    <id root="2.16.156.10011.1.26" extension="1-14B08病"/>
+                    <name>1-14B08病</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2901      "/>
+                        <name>成人康复</name>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </representedOrganization>
+                </assignedAuthor>
+              </author>
+            </act>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code displayName="行政管理"/>
+          <text/>
+          <entry typeCode="COMP">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE09.00.108.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="死亡患者尸检标志"/>
+              <value xsi:type="BL" value="false"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE09.00.103.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="病案质量"/>
+              <effectiveTime value="20220217"/>
+              <value xsi:type="CD" code="1" displayName="甲" codeSystem="2.16.156.10011.2.3.2.29" codeSystemName="病案质量等级表"/>
+              <author>
+                <time/>
+                <assignedAuthor>
+                  <id root="2.16.156.10011.1.4" extension="0518        "/>
+                  <code displayName="质控医生"/>
+                  <assignedPerson>
+                    <name>王正一</name>
+                  </assignedPerson>
+                </assignedAuthor>
+              </author>
+              <author>
+                <time/>
+                <assignedAuthor>
+                  <id root="2.16.156.10011.1.4" extension="0398        "/>
+                  <code displayName="质控护士"/>
+                  <assignedPerson>
+                    <name>李卓</name>
+                  </assignedPerson>
+                </assignedAuthor>
+              </author>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="18776-5" displayName="TREATMENT PLAN" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.194.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院31天内再住院标志"/>
+              <value xsi:type="BL" value="false"/>
+              <entryRelationship typeCode="GEVL" negationInd="false">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.195.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="出院31天内再住院目的"/>
+                  <value xsi:type="ST">NA</value>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="48768-6" displayName="PAYMENT SOURCES" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE07.00.007.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医疗付费方式代码"/>
+              <value xsi:type="CD" code="07" displayName="全自费" codeSystem="2.16.156.10011.2.3.1.269" codeSystemName="医疗付费方式代码表"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="HDSD00.11.142" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="住院总费用"/>
+              <value xsi:type="MO" value="61374.41" currency="元"/>
+              <entryRelationship typeCode="COMP" negationInd="false">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.143" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="住院总费用-自付金额（元）"/>
+                  <value xsi:type="MO" value="61374.41" currency="元"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.147" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="综合医疗服务费-一般医疗服务费"/>
+                  <value xsi:type="MO" value="1298.00" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.148" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="综合医疗服务费-一般治疗操作费"/>
+                  <value xsi:type="MO" value="9871.90" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.145" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="综合医疗服务费-护理费"/>
+                  <value xsi:type="MO" value="10096.10" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.146" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="综合医疗服务费-其他费用"/>
+                  <value xsi:type="MO" value="0.00" currency="元"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.121" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="诊断-病理诊断费"/>
+                  <value xsi:type="MO" value="0.00" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.123" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="诊断-实验室诊断费"/>
+                  <value xsi:type="MO" value="5576.00" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.124" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="诊断-影像学诊断费"/>
+                  <value xsi:type="MO" value="2345.00" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.122" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="诊断-临床诊断项目费"/>
+                  <value xsi:type="MO" value="2746.80" currency="元"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.129" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="治疗-非手术治疗项目费"/>
+                  <value xsi:type="MO" value="155.10" currency="元"/>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="HDSD00.11.130" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="治疗-非手术治疗项目费-临床物理治疗费"/>
+                      <value xsi:type="MO" value="155.10" currency="元"/>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.131" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="治疗-手术治疗费"/>
+                  <value xsi:type="MO" value="176.00" currency="元"/>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="HDSD00.11.132" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="治疗-手术治疗费-麻醉费"/>
+                      <value xsi:type="MO" value="176.00" currency="元"/>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="HDSD00.11.133" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="治疗-手术治疗费-手术费"/>
+                      <value xsi:type="MO" value="0.00" currency="元"/>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="HDSD00.11.055" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集 " displayName="康复费"/>
+              <value xsi:type="MO" value="4508.00" currency="元"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="HDSD00.11.136" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="中医治疗费"/>
+              <value xsi:type="MO" value="0.00" currency="元"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="HDSD00.11.098" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="西药费"/>
+              <value xsi:type="MO" value="19216.21" currency="元"/>
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.099" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="西药费-抗菌药物费用"/>
+                  <value xsi:type="MO" value="5207.60" currency="元"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.135" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="中药费-中成药费"/>
+                  <value xsi:type="MO" value="96.75" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.134" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="中药费-中草药费"/>
+                  <value xsi:type="MO" value="656.96" currency="元"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.115" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="血费"/>
+                  <value xsi:type="MO" value="0.00" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.111" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="白蛋白类制品费"/>
+                  <value xsi:type="MO" value="0.00" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.113" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="球蛋白类制品费"/>
+                  <value xsi:type="MO" value="0.00" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.112" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="凝血因子类制品费"/>
+                  <value xsi:type="MO" value="0.00" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.114" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="细胞因子类制品费"/>
+                  <value xsi:type="MO" value="0.00" currency="元"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.038" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="一次性医用材料费-检查用"/>
+                  <value xsi:type="MO" value="518.36" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.040" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="一次性医用材料费-治疗用"/>
+                  <value xsi:type="MO" value="1854.23" currency="元"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="HDSD00.11.039" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="一次性医用材料费-手术用"/>
+                  <value xsi:type="MO" value="412.00" currency="元"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="HSDB05.10.130" codeSystem="2.16.156.10011.2.2.4" codeSystemName="住院病案首页基本数据集" displayName="其他费"/>
+              <value xsi:type="MO" value="1847.00" currency="元"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

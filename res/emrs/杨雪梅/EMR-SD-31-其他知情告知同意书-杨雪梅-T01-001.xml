@@ -1,0 +1,230 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.51"/>
+  <id root="2.16.156.10011.1.1" extension="7fcff22f149247fcaaf0"/>
+  <code code="C0031" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>其他知情同意书</title>
+  <effectiveTime value="20220610102535"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole>
+      <id root="2.16.156.10011.1.11" extension="1000044289"/>
+      <id root="2.16.156.10011.1.12" extension="0275928"/>
+      <id root="2.16.156.10011.1.34" extension="39862"/>
+      <patient>
+        <id root="2.16.156.10011.1.3" extension="513***********6402"/>
+        <name>杨**</name>
+        <administrativeGenderCode code="2" displayName="女性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <birthTime value="19881001"/>
+        <age value="33" unit="岁"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20220402072550"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="1021"/>
+      <assignedPerson>
+        <name>邹琴</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <legalAuthenticator typeCode="LA">
+    <time value="20220402072550"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="2003/1021"/>
+      <code/>
+      <assignedPerson>
+        <name>医师/邹琴</name>
+      </assignedPerson>
+    </assignedEntity>
+  </legalAuthenticator>
+  <authenticator>
+    <time value="20220402072550"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.3" extension="513***********6402"/>
+      <code displayName="患者"/>
+      <assignedPerson>
+        <name>杨**</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time value="20220402072550"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.3"/>
+      <code code="01" displayName="本人" codeSystem="2.16.156.10011.2.3.3.8" codeSystemName="家庭关系代码表(GB/T 4761)"/>
+      <assignedPerson>
+        <name>杨**</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <effectiveTime/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization>
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="08"/>
+                <name>08床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-6C05"/>
+                    <name>1-6C05房</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2201    "/>
+                        <name>妇产科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1002    "/>
+                            <name>妇产科一病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <title/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value xsi:type="CD" code="O70.000" displayName="分娩时Ⅰ度会阴裂伤" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <title/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value xsi:type="CD" code="Z37.000" displayName="单一活产" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <title/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value xsi:type="CD" code="O80.000" displayName="头位顺产" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <title/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value xsi:type="CD" code="O36.601" displayName="妊娠合并巨大儿" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <title/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value xsi:type="CD" code="Z35.900" displayName="高危妊娠监督" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="34895-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="EDUCATION NOTE"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE09.00.117.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="知情同意书名称"/>
+              <value xsi:type="ST">产科知情同意书</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE09.00.116.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="知情同意内容"/>
+              <value xsi:type="ST">产妇目前情况和诊断：目前情况： 杨**，女，33岁，四川省人，已婚，育2-0-6-2。既往体健。对奥硝唑注射液过敏；对草莓、芒果及海鲜过敏。因“停经9月余，下腹阵痛3小时余。”入院。查体：腹部膨隆如孕足月。产科检查：经产妇，骨盆外测量：24-26-16-9（cm）。宫高34cm，腹围105cm，胎儿体重估计3900克。胎动存，胎位LOA，胎心143次/分。宫缩规则，间歇25秒，持续2-3分钟。阴道内诊：宫颈容受100%，宫口开8cm，胎先露头，S-2.0，胎膜未破。辅助检查：2022-03-18（本院）B超：宫内单活胎、头位、晚孕（双顶径93mm,股骨长72mm,羊水指数约170mm。,S/D=2.84。）。 目前诊断：高危妊娠监督（G9P3孕40周+3天LOA临产） 一、分娩过程中可能发生的意外及并发症等风险： 1.产前可能出现：产前出血、胎盘早剥、子痫、脑血管意外、心衰、肝、肾功能不全、胎儿宫内死亡。 2.分娩过程中可能会出现：难产剖宫产、子宫胎盘卒中、羊水栓塞、宫缩乏力、产后出血、失血性休克、DIC、会阴裂伤、子宫破裂。 3.新生儿可能会出现：胎儿宫内窒息（急性、慢性）、新生儿窒息、死亡、新生儿产伤（锁骨骨折、臂丛神经损伤等）、新生儿畸形、早产儿生活能力低下、硬肿症、自然出血症、肺炎等。 4.产后可能会出现：胎盘胎膜残留、胎盘植入、产褥感染、产后发热、尿潴留。会阴切开愈合欠佳、会阴切开感染、剖宫产切口感染。 5.其他可能发生的无法预料或者不能防范的并发症等。 二、分娩过程中可能需要： 催产素引产、催产素加强宫缩、人工破膜、会阴切开、产前助产、剖宫产、新生儿窒息抢救、产后大出血抢救（输血、宫腔填纱、子宫动脉缝扎、子宫切除、髂内动脉栓塞）、清宫。 三、建议处理方案： 医院待产：等待自然分娩。必要时催产素引产，人工破膜。在试产中出现异常情况需急诊剖宫产。 四、胎盘处理方式： 由院方处理。 五、其他： 孕产妇（受委托人）签名： 签名时间： 年 月 日 时 分 经治医师签名：邹琴 签名时间：2022年04月02日07时18分</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code displayName="意见章节"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.018.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医疗机构的意见"/>
+              <value xsi:type="ST">同意</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.018.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="患者的意见"/>
+              <value xsi:type="ST">同意</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

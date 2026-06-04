@@ -1,0 +1,54 @@
+.emedit {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.emedit-content {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+  background: #fff;
+}
+
+.emedit-content .tiptap {
+  min-height: 400px;
+  outline: none;
+  color: #000000;
+  font-weight: 500;
+}
+
+/* 带前缀的段落节点 */
+.emedit-content .tiptap p.prefixed-paragraph {
+  display: flex;
+  align-items: baseline;
+  margin: 0.75rem 0;
+  line-height: 1.8;
+}
+
+.emedit-content .tiptap p.prefixed-paragraph .pp-label {
+  flex-shrink: 0;
+  color: #555555;
+  font-weight: 600;
+  user-select: none;
+  cursor: default;
+  white-space: nowrap;
+}
+
+.emedit-content .tiptap p.prefixed-paragraph .pp-body {
+  flex: 1;
+  min-width: 0;
+  outline: none;
+  color: #000000;
+}
+
+/* 空内容时的占位提示 */
+.emedit-content .tiptap p.prefixed-paragraph .pp-body:empty::before {
+  content: '在此输入...';
+  color: #c0c0c0;
+  pointer-events: none;
+  font-weight: 400;
+}

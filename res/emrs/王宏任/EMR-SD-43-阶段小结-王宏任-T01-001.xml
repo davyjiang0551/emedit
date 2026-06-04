@@ -1,0 +1,260 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.63"/>
+  <id root="2.16.156.10011.1.1" extension="e9dc8e5a73bc42c9affc"/>
+  <code code="C0043" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>阶段小结</title>
+  <effectiveTime value="20220610102707"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.12" extension="0274936"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="未带"/>
+        <name>王**</name>
+        <administrativeGenderCode code="1" displayName="男性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <birthTime value="19301231"/>
+        <age value="91" unit="岁"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20220130154700"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0553"/>
+      <assignedPerson>
+        <name>周超凡</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <authenticator>
+    <time value="20220130154700"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="2003/0553,2002/0142"/>
+      <code displayName="医师签名"/>
+      <assignedPerson>
+        <name>医师/周超凡,主治医师/翁贤君</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <documentationOf>
+    <serviceEvent>
+      <code/>
+      <effectiveTime value="20220130154700"/>
+    </serviceEvent>
+  </documentationOf>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <code displayName="入院日期时间"/>
+      <effectiveTime xsi:type="IVL_TS" value="20211231091800"/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization>
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="17"/>
+                <name>17床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-14B08"/>
+                    <name>1-14B08房</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2901      "/>
+                        <name>康复科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1010      "/>
+                            <name>康复病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="10154-3" displayName="CHIEF COMPLAINT" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry typeCode="COMP" contextConductionInd="true">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.01.119.00" displayName="主诉" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">右侧肢体无力5年余</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="46241-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HOSPITAL ADMISSION DX"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.148.00" displayName="入院情况" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">患者，男性，91岁，既往有高血压病病史10余年，40余年前有“肺结核”病史（已治愈），“双眼白内障”病史数年行手术治疗，此次因“右侧肢体无力5年余”入院。查体：T 36.7℃，P 76次/分，R 19次/分，BP 143/74mmHg。神志清，查体配合欠佳，双侧瞳孔等大等圆，直径约2.5mm，对光反射存在，右侧鼻唇沟偏浅，伸舌不配合，颈软，双肺呼吸音稍粗，双肺未闻及明显干湿性罗音，心律齐，心音中等，各瓣膜未闻及病理性杂音，腹部触诊不配合，肌力配合欠佳，四肢可见自主活动，四肢肌张力增高，双侧巴氏征阳性。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" displayName="入院诊断-西医诊断编码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="CD" code="G24.902" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10" displayName="运动障碍"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" displayName="入院诊断-中医病名代码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录">
+                <qualifier>
+                  <name displayName="中医病名代码"/>
+                </qualifier>
+              </code>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" displayName="入院诊断-中医证候代码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录">
+                <qualifier>
+                  <name displayName="中医证候名称"/>
+                </qualifier>
+              </code>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" displayName="Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.184.00" displayName="目前情况" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">患者仍有咳嗽咳痰，偶有恶心，无呕吐、发热等不适。查体：生命体征平稳，双肺呼吸音稍粗，双肺闻及少许干湿性啰音，心律齐，心音中等，各瓣膜未闻及病理性杂音，腹部触诊不配合，专科查体不配合。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.028.00" displayName="中医“四诊”观察结果" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" displayName="目前诊断-西医诊断编码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="CD" code="R52.900" displayName="疼痛" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" displayName="目前诊断-中医病名代码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录">
+                <qualifier>
+                  <name displayName="中医病名代码"/>
+                </qualifier>
+              </code>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" displayName="目前诊断-中医证候代码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录">
+                <qualifier>
+                  <name displayName="中医证候代码"/>
+                </qualifier>
+              </code>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="18776-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="TREATMENT PLAN"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.159.00" displayName="今后治疗方案" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">1.定期复查血常规、肝肾功能等检查。2.治疗上予氨氯地平片、厄贝沙坦片控制血压，“多潘立酮片”促胃肠蠕动，阿米卡星针0.4g ivgtt qd，“瑞代营养液”鼻饲营养支持，“开塞露”通便等对症支持治疗。3.根据患者病情变化调整下一步治疗方案。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.300.00" displayName="治则治法" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="10160-0" displayName="HISTORY OF MEDICATION USE" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE08.50.047.00" displayName="中药煎煮方法" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.136.00" displayName="中药用药方法" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.287.00" displayName="医嘱内容" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="8648-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Hospital Course"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.296.00" displayName="诊疗过程描述" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">入院后完善相关检查：2022-01-01血常规+C反应蛋白测定,检验报告：白细胞计数 10.26*10^9/L ↑，中性粒细胞百分比 64.3%，红细胞计数 4.26*10^12/L ↓，血红蛋白 134g/L，血小板 234*10^9/L，C反应蛋白 48.76mg/L ↑。2022-01-01凝血功能检查,检验报告：凝血酶原时间 13.3秒，国际标准化比值 1.00，活化部分凝血活酶时间 28.3秒 ↓，凝血酶时间 16.0秒。2022-01-01大生化,检验报告：葡萄糖 5.58mmol/L，肌酐 83.3umol/L，尿酸 377.0umol/L，白蛋白 36.6g/L ↓，丙氨酸氨基转移酶 13U/L，天门冬氨酸氨基转移酶 20U/L，总胆固醇 3.92mmol/L，甘油三酯 1.05mmol/L，高密度脂蛋白 1.44mmol/L，低密度脂蛋白 2.11mmol/L，钾 4.09mmol/L，钠 134.6mmol/L ↓，氯 101.1mmol/L。2022-01-01 CT摄片(胸部+心脏CT平扫(报告单号:518648))检查报告：检查结果两肺慢性支气管炎、两肺气肿（小叶中心型）伴局部支扩。两肺散在炎性、纤维灶。两侧胸腔少量积液伴胸膜轻度增厚冠脉及胸、腹主动脉管壁钙化纵隔内多个小淋巴结显示附及：两肾多发囊肿。2022-01-07痰液细菌培养及鉴定,检验报告：阿米卡星敏感，环丙沙星敏感，头孢哌酮/舒巴坦敏感，亚胺培南耐药，左氧氟沙星敏感。2022-01-11血气分析,检验报告：酸碱度 7.28 ↓，二氧化碳分压 34.1mmHg ↓，氧分压 61.8mmHg ↓，氧饱和度 88.6% ↓，乳酸 10.65mmol/L ↑，实际碳酸氢根 16.2mmol/L ↓，细胞外液碱剩余 -10.5mmol/L ↓，碱剩余 -9.4mmol/L ↓。2022-01-11急诊血常规+急诊C-反应蛋白测定,检验报告：白细胞计数 17.90*10^9/L ↑，中性粒细胞百分比 90.5% ↑，红细胞计数 4.79*10^12/L，血红蛋白 148g/L，血小板 298*10^9/L，C反应蛋白 33.84mg/L ↑。2022-01-11急诊凝血功能检查+D-二聚体测定,检验报告：凝血酶原时间 13.6秒，国际标准化比值 1.03，纤维蛋白原测定 4.22g/L ↑，凝血酶时间 18.5秒，D-二聚体 2.33mg/L ↑。2022-01-11急诊心功能,急诊肾功能,急诊肝功能,急诊葡萄糖,检验报告：急诊葡萄糖 9.86mmol/L，急诊谷丙转氨酶 72U/L ↑，乳酸脱氢酶 338U/L ↑。2022-01-11 CT摄片(全腹部+盆腔+肛门CT平扫(社)(报告单号:518648))检查报告：检查结果两肾囊肿考虑；膀胱壁增厚:提示膀胱炎可能,前列腺肥大伴钙化；胆囊颈部小结石不全性肠梗阻左侧腹股沟斜疝胃内导管置入；另见；两肺下叶炎性灶。2022-01-11血气分析,检验报告：酸碱度 7.39，二氧化碳分压 34.3mmHg ↓，氧分压 61.1mmHg ↓，氧饱和度 74.5% ↓，乳</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

@@ -1,0 +1,230 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.51"/>
+  <id root="2.16.156.10011.1.1" extension="2e775f3cca2f4f67afe4"/>
+  <code code="C0031" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>其他知情同意书</title>
+  <effectiveTime value="20220610102748"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole>
+      <id root="2.16.156.10011.1.11" extension="0000011323"/>
+      <id root="2.16.156.10011.1.12" extension="0275580"/>
+      <id root="2.16.156.10011.1.34" extension="37696"/>
+      <patient>
+        <id root="2.16.156.10011.1.3" extension="522***********4010"/>
+        <name>周**</name>
+        <administrativeGenderCode code="1" displayName="男性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <birthTime value="19770805"/>
+        <age value="44" unit="岁"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20220315120543"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0144"/>
+      <assignedPerson>
+        <name>黄顺利</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <legalAuthenticator typeCode="LA">
+    <time value="20220315120543"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="2002/0144"/>
+      <code/>
+      <assignedPerson>
+        <name>主治医师/黄顺利</name>
+      </assignedPerson>
+    </assignedEntity>
+  </legalAuthenticator>
+  <authenticator>
+    <time value="20220315120543"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.3" extension="522***********4010"/>
+      <code displayName="患者"/>
+      <assignedPerson>
+        <name>周**</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time value="20220315120543"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.3"/>
+      <code code="01" displayName="本人" codeSystem="2.16.156.10011.2.3.3.8" codeSystemName="家庭关系代码表(GB/T 4761)"/>
+      <assignedPerson>
+        <name>周**</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <effectiveTime/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization>
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="29"/>
+                <name>29床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-12B11"/>
+                    <name>1-12B11房</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2701    "/>
+                        <name>骨科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1008    "/>
+                            <name>骨科病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <title/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value xsi:type="CD" code="S39.910" displayName="腰部软组织损伤" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <title/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value xsi:type="CD" code="S92.200" displayName="跗骨骨折，其他的" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <title/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value xsi:type="CD" code="S82.600" displayName="外踝骨折" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <title/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value xsi:type="CD" code="S01.001" displayName="头皮裂伤" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+          <title/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="疾病诊断编码"/>
+              <value xsi:type="CD" code="N20.000" displayName="肾结石" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="34895-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="EDUCATION NOTE"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE09.00.117.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="知情同意书名称"/>
+              <value xsi:type="ST">静脉血栓栓塞症预防性抗凝治疗知情同意书</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE09.00.116.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="知情同意内容"/>
+              <value xsi:type="ST">疾病介绍和治疗情况：静脉血栓塞症(VIE)是包括深静脉血栓形成和肿血松栓塞症在内的一组血栓栓塞性疾病，是遗传、环境及行为等多种危险因素共同作用所致的全身性疾病，是住院患者常见并发症和重要的死亡原因之一。静脉血控栓塞症除了可以引起死亡的严重后果，也可以导致存活患者持续存在严重慢性并发症：静脉回流障码和慢性肺动脉高压，严重影响患者的身体健康和生活质量。国际和国内的大量研究资料已经证实：对于住院患者，静脉血栓栓塞症的预防性抗凝治疗能极大降低患者的死亡风险，而且预防性抗凝治疗的获益是大于风险的。 根据患者目前的病情，需要进行针对静脉血栓栓塞忙的预防性抗凝治疗。 治疗中需要注意的问题及潜在风险和对策：由于静脉血栓栓塞症的发生是十分复杂的病理、生理过程，并且因患者个体的特殊体质等因素，患者可能在预防性抗凝治疗过程中或者治疗后发生一些并发症或其他风险，造成患者身体不同程度的损害。且发生下述风险和意外，医生会采取积极应对措施。 1、①不同部位出血：注射部位小血肿；出血性脑血管意外：有出血倾向的器官损伤；②或出血风险的增加；3对凝血药物有所影响等； 2、肝素诱导的血小板减少症 3、对抗凝药物物过敏； 4、化验指标的异常；如一谷氨酰胺转肽酶、转氨酶、脂肪酶、淀粉酶等； 5、注射部位偶有反肤反应：红斑、硬结、钙沉着以及非常罕见的皮肤坏死等； 6、见胃肠道反应：如恶心、呕吐、腹污； 7、骨质疏松和自发性骨折； 8、抗凝治疗过程中仍发生静脉血栓栓塞症和肺栓塞可能； 9、其他不可预料或无法预料的不良后果。 其它治疗方案选择：如果患者不选用预防性抗凝药物治疗，可选择仅用物理方法预防下肢深血栓形成，物理方法分为三种：1：足背屈。2：弹力袜（脑卒中，肢体动脉硬化闭塞症，下肢外伤感染患者禁用）3：下肢气压治疗（已形成血栓患者禁用）。 优点：无出血风险 。 缺点：预防血栓效果差于抗凝药物 ，较使用抗凝药物静脉血栓拴塞发生可能性大。 患者知情选择：我已详细阅读以上内容，对医生详细告知的各种风险表示完全理解， 经慎重考虑，我同意进行静脉血栓栓塞症的预防性抗凝治疗。 患者签名： 签名时间： 年 月 日</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code displayName="意见章节"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.018.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="医疗机构的意见"/>
+              <value xsi:type="ST">同意</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.018.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="患者的意见"/>
+              <value xsi:type="ST">我已详细阅读以上内容，对医生详细告知的各种风险表示完全理解， 经慎重考虑，我同意进行静脉血栓栓塞症的预防性抗凝治疗。</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

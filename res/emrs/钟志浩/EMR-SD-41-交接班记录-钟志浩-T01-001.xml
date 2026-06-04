@@ -1,0 +1,226 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.61"/>
+  <id root="2.16.156.10011.1.1" extension="d5ccb9af6de34297937c"/>
+  <code code="C0041" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>交接班记录</title>
+  <effectiveTime value="20220610103512"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.12" extension="0274329"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="360***********5918"/>
+        <name>钟**</name>
+        <administrativeGenderCode code="1" displayName="男性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <birthTime value="20000518000000"/>
+        <age value="21" unit="岁"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20211113163506"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0542"/>
+      <code displayName="文档创作者"/>
+      <assignedPerson>
+        <name>周德渊</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <authenticator>
+    <time value="20211113163506"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0792"/>
+      <code displayName="交班者"/>
+      <assignedPerson>
+        <name>金王杰</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <authenticator>
+    <time value="20211113163506"/>
+    <signatureCode/>
+    <assignedEntity>
+      <id root="2.16.156.10011.1.4" extension="0792        "/>
+      <code displayName="接班者"/>
+      <assignedPerson>
+        <name>周德渊</name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <code displayName="入院日期时间"/>
+      <effectiveTime value="20211113161014"/>
+      <location>
+        <healthCareFacility>
+          <serviceProviderOrganization>
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="28"/>
+                <name>28床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="1-11B13"/>
+                    <name>1-11B13</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2601    "/>
+                        <name>外科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1007    "/>
+                            <name>外科病区</name>
+                            <asOrganizationPartOf classCode="PART">
+                              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                                <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+                                <name>温州市鹿城区人民医院</name>
+                              </wholeOrganization>
+                            </asOrganizationPartOf>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="10154-3" displayName="CHIEF COMPLAINT" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry typeCode="COMP" contextConductionInd="true">
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.01.119.00" displayName="主诉" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">脐周疼痛10天，加重1天</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="46241-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HOSPITAL ADMISSION DX"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.148.00" displayName="入院情况" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">患者10天前无明显诱因下出现脐周隐痛、呈阵发性，疼痛与体位改变无关，无向它处放射痛，无恶心、呕吐，无反酸、嗳气，无腹胀、腹泻，当时未在意，1天前进食后出现疼痛加重，呈阵发性，程度较前加剧，无恶心、呕吐，无腹胀，解大便一次，呈稀水样便，未见粘液血便，无里急后重，皮肤、眼白无发黄，无胸闷、气促，无咳痰、咳痰，无尿频、尿急、尿痛、无肉眼血尿，无腰背部疼痛，无发热、畏寒，今来我院就诊，查全腹部CT：獭尾肝，脾肿大，不全性肠梗阻。新型冠状病毒核酸检测 阴性。门诊未予处理，为求进一步治疗，门诊拟“不全性肠梗阻”收住。 患者自患病以来，神志清，精神软，胃纳睡眠差，大便如上述，小便色黄量可，近期体重无明显下降。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" displayName="入院诊断-西医诊断编码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="CD" code="K56.700" displayName="肠梗阻" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" displayName="入院诊断-中医病名代码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" displayName="入院诊断-中医证候代码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="29548-5" displayName="Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.184.00" displayName="目前情况" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">患者诉偶有腹痛、腹胀，无恶心、呕吐，无胸闷、胸痛，无畏寒、发热，二便无殊。查体：T 36.8℃，P 71次/分钟，R 20次/分钟。精神软，皮肤巩膜无黄染，双肺呼吸音清，腹平，软，未见明显胃肠型及蠕动波,下腹部深压痛，无反跳痛，余腹无压痛，肝胆脾肋下未及，移动性浊音(－)。辅助检查：血常规：淋巴细胞百分比 13.4% ↓，单核细胞百分比 12.8% ↑，淋巴细胞绝对值 0.74*10^9/L ↓，单核细胞绝对值 0.71*10^9/L ↑，红细胞分布宽度CV 15.5% ↑，C反应蛋白 20.52mg/L ↑。凝血功能：凝血酶原时间 14.7秒 ↑，活化部分凝血活酶时间 47.7秒 ↑。葡萄糖、谷丙转氨酶、肌酐、电解质均未见明显异常，尿素 2.8mmol/L ↓。血型 O型，Rh(D) 阳性 ↑。术前五项均阴性。胸部+心脏CT平扫(报告单号:514412)：右肺上叶及左肺下叶纤维、增殖灶，考虑陈旧性结核；必要时结合临床相关检查。左肺下叶磨玻璃小结节，建议6-12 个月复查。右肺中叶及左侧上肺叶舌段少许纤维灶。杨开凡主治医师查房后分析：目前患者诊断：1.不全性肠梗阻，2.两肺陈旧性肺结核3.脾大。肠梗阻引起疼痛多需鉴别：1.消化性溃疡伴穿孔：既往有消化性溃疡病史，突发上腹部刀割样剧痛继而波及全腹，全腹肌紧张，压痛、反跳痛弥漫性腹膜炎体征，患者可排除。2.急性胰腺炎:饮酒或暴饮暴食后出现剧烈腹痛，以中上腹部为主，呕吐后腹痛无缓解，血尿淀粉酶及腹部CT可明确诊断。该患者不支持。现患者腹痛腹胀较前缓解，继续禁食，头孢呋辛钠针2.25静滴q12h抗感染、间苯三酚针120mg静滴QD解痉、补液等对症支持治疗，患者陈旧性肺结核，予以结核菌涂片检查(痰液)、结核菌培养及鉴定、GeneXpert、PPD试验、结核菌抗体、红细胞沉降率检查，继续观察患者腹痛腹胀变化情况。</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.01.024.00" displayName="目前诊断-西医诊断编码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="CD" code="K56.700" displayName="肠梗阻" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="ICD-10"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" displayName="目前诊断-中医病名代码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE05.10.130.00" displayName="目前诊断-中医证候代码" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="CD" code="B09." displayName="其他证候类术语" codeSystem="2.16.156.10011.2.3.3.14" codeSystemName="中医病证分类与代码表( GB/T 15657)"/>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.028.00" displayName="中医“四诊”观察结果" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">无</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="18776-5" displayName="TREATMENT PLAN" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.298.00" displayName="接班诊疗计划" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">NA</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.300.00" displayName="治则治法" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">无</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="8648-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Hospital Course"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.296.00" displayName="诊疗过程描述" codeSystem="2.16.156.10011.2.3.3.11" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="ST">入院后完善相关检查，予以异烟肼片0.3 g 口服 QD，利福平胶囊 0.6 g 口服 QD，吡嗪酰胺胶囊0.5 g 口服 TID ，乙胺丁醇片750 mg 口服 QD四联抗结核治疗，于2021年12月10日在全身麻醉下行腹腔镜下右半结肠切除术（回、结肠对端吻合术）。术后予以头孢曲松钠针3 g 静滴 QD 抗感染等对症补液治疗。 辅助检查：2021-11-13血常规：淋巴细胞百分比 13.4% ↓，单核细胞百分比 12.8% ↑，淋巴细胞绝对值 0.74*10^9/L ↓，单核细胞绝对值 0.71*10^9/L ↑，C反应蛋白 20.52mg/L ↑。凝血功能：凝血酶原时间 14.7秒 ↑，活化部分凝血活酶时间 47.7秒 ↑。肝肾功能,电解质,葡萄糖均未见明显异常。术前五项均阴性，血型 O型，Rh(D) 阳性 ↑。红细胞沉降率 9mm/H。结核杆菌抗体 阴性。结核菌涂片检查（痰）：夜间痰性状 粘液，镜检结果 阴性。GeneXpert：结核分枝杆菌复合群 未检出。2021-11-16结核菌涂片检查（痰）：夜间痰性状 粘液，镜检结果 阴性，清晨痰性状 粘液，镜检结果 阴性。血常规：白细胞计数 3.30*10^9/L ↓，单核细胞百分比 12.4% ↑，淋巴细胞绝对值 0.68*10^9/L ↓，红细胞计数 4.11*10^12/L ↓。2021-12-03血常规：中性粒细胞百分比 75.1% ↑，淋巴细胞百分比 10.7% ↓，单核细胞百分比 10.3% ↑，淋巴细胞绝对值 0.50*10^9/L ↓，红细胞计数 4.17*10^12/L ↓。凝血功能未见异常，2021-12-03钙测定,肾功能检查,肝功能检查,电解质检查,检验报告：尿素 2.21mmol/L ↓，尿酸 548.0umol/L ↑，总蛋白 63.1g/L ↓，白蛋白 39.0g/L ↓，丙氨酸氨基转移酶 104U/L ↑，天门冬氨酸氨基转移酶 94U/L ↑，γ-谷氨酰基转移酶 66U/L ↑。2021-12-13血常规：中性粒细胞百分比 85.2% ↑，淋巴细胞百分比 6.8% ↓，红细胞计数 2.77*10^12/L ↓，血红蛋白 92g/L ↓，C反应蛋白 131.91mg/L ↑。2021-12-13钙测定,肾功能检查,肝功能检查,电解质检查,检验报告：尿素 3.02mmol/L ↓，肌酐 53.4umol/L ↓，尿酸 113.0umol/L ↓，总蛋白 54.3g/L ↓，白蛋白 33.0g/L ↓。2021-12-17血常规：中性粒细胞百分比 83.1% ↑，中性粒细胞绝对值 6.95*10^9/L ↑，淋巴细胞绝对值 0.61*10^9/L ↓，红细胞计数 3.16*10^12/L ↓，血红蛋白 106g/L ↓。2021-12-23血常规：中性粒细胞百分比 78.3% ↑，红细胞计数 3.10*10^12/L ↓，血红蛋白 108g/L ↓。2021-12-23钙测定,肾功能检查,肝功能检查,电解质检查,检验报告：尿素 1.80mmol/L ↓，肌酐 52.0umol/L ↓，总蛋白 64.0g/L ↓。2022-01-01血常规+C反应蛋白测定,检验报告：淋巴细胞百</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

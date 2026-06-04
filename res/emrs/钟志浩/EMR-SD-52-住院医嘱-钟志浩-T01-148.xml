@@ -1,0 +1,222 @@
+<ClinicalDocument xmlns="urn:hl7-org:v3"  xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\sdschemas\SDA.xsd">
+  <realmCode code="CN"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040"/>
+  <templateId root="2.16.156.10011.2.1.1.72"/>
+  <id root="2.16.156.10011.1.1" extension="5f4c29f049104e53bdd4"/>
+  <code code="C0052" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
+  <title>住院医嘱</title>
+  <effectiveTime value="20220610103512"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
+  <languageCode code="zh-CN"/>
+  <setId/>
+  <versionNumber/>
+  <recordTarget typeCode="RCT" contextControlCode="OP">
+    <patientRole classCode="PAT">
+      <id root="2.16.156.10011.1.12" extension="0274329"/>
+      <patient classCode="PSN" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.3" extension="360***********5918"/>
+        <name>钟**</name>
+        <administrativeGenderCode code="1" displayName="男性" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)"/>
+        <age value="21" unit="岁"/>
+      </patient>
+      <providerOrganization>
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </providerOrganization>
+    </patientRole>
+  </recordTarget>
+  <author typeCode="AUT" contextControlCode="OP">
+    <time value="20211231152554"/>
+    <assignedAuthor classCode="ASSIGNED">
+      <id root="2.16.156.10011.1.7" extension="0542                "/>
+      <code displayName="医嘱开立者"/>
+      <assignedPerson>
+        <name>周德渊</name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <custodian typeCode="CST">
+    <assignedCustodian classCode="ASSIGNED">
+      <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
+        <id root="2.16.156.10011.1.5" extension="33030200-2"/>
+        <name>温州市鹿城区人民医院</name>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id/>
+      <setId/>
+      <versionNumber/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf typeCode="COMP">
+    <encompassingEncounter classCode="ENC" moodCode="EVN">
+      <code/>
+      <effectiveTime/>
+      <location typeCode="LOC">
+        <healthCareFacility classCode="SDLOC">
+          <serviceProviderOrganization classCode="ORG" determinerCode="INSTANCE">
+            <asOrganizationPartOf classCode="PART">
+              <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                <id root="2.16.156.10011.1.22" extension="28"/>
+                <name>28床</name>
+                <asOrganizationPartOf classCode="PART">
+                  <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <id root="2.16.156.10011.1.21" extension="28"/>
+                    <name>28病房</name>
+                    <asOrganizationPartOf classCode="PART">
+                      <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <id root="2.16.156.10011.1.26" extension="2601    "/>
+                        <name>外科</name>
+                        <asOrganizationPartOf classCode="PART">
+                          <wholeOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <id root="2.16.156.10011.1.27" extension="1007    "/>
+                            <name>外科病区</name>
+                          </wholeOrganization>
+                        </asOrganizationPartOf>
+                      </wholeOrganization>
+                    </asOrganizationPartOf>
+                  </wholeOrganization>
+                </asOrganizationPartOf>
+              </wholeOrganization>
+            </asOrganizationPartOf>
+          </serviceProviderOrganization>
+        </healthCareFacility>
+      </location>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <code code="8716-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="VITAL SIGNS"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE04.10.188.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="体重"/>
+              <value xsi:type="PQ" value="56.00" unit="kg"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="46209-3" codeSystem="2.16.840.1.113883.6.1" displayName="Provider Orders" codeSystemName="LOINC"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE06.00.286.00" displayName="医嘱类别" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+              <value xsi:type="CD" code="1" displayName="长期医嘱" codeSystem="2.16.156.10011.2.3.2.58" codeSystemName="医嘱类别代码表"/>
+            </observation>
+          </entry>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <statusCode/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.289.00" displayName="医嘱项目类型" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+                  <value xsi:type="CD" code="01" displayName="药品类医嘱" codeSystem="2.16.156.10011.2.3.1.268" codeSystemName="医嘱项目类型代码表"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <code code="DE06.00.288.00" displayName="医嘱项目内容" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+                  <effectiveTime>
+                    <low value="20211231152400"/>
+                    <high value="20220107082600"/>
+                  </effectiveTime>
+                  <value xsi:type="ST">利福平胶囊 0.15g*100粒/瓶 0.6g 口服 QD 08[西药房]</value>
+                  <author>
+                    <time value="20211231152554"/>
+                    <assignedAuthor>
+                      <id root="2.16.156.10011.1.4" extension="0542                "/>
+                      <code displayName="医嘱开立者"/>
+                      <assignedPerson>
+                        <name>周德渊</name>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>外科</name>
+                      </representedOrganization>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="ATND">
+                    <time value="20211231152745"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4" extension="0676            "/>
+                      <code displayName="医嘱审核人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>周淼苗</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="20220106000000"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4" extension="0676            "/>
+                      <code displayName="医嘱核对人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>周淼苗</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="20220107082600"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4" extension="0676            "/>
+                      <code displayName="医嘱停止人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>付奇平</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <participant typeCode="ATND">
+                    <time value="20220107082600"/>
+                    <participantRole classCode="ASSIGNED">
+                      <id root="2.16.156.10011.1.4" extension="NA"/>
+                      <code displayName="医嘱取消人"/>
+                      <playingEntity classCode="PSN" determinerCode="INSTANCE">
+                        <name>NA</name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE06.00.290.00" displayName="医嘱执行状态" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+                      <value xsi:type="ST">停止</value>
+                      <performer>
+                        <time value="20220106000000"/>
+                        <assignedEntity>
+                          <id root="2.16.156.10011.1.4" extension="0676            "/>
+                          <code displayName="医嘱执行者"/>
+                          <assignedPerson>
+                            <name>周淼苗</name>
+                          </assignedPerson>
+                          <representedOrganization>
+                            <name>西药房</name>
+                          </representedOrganization>
+                        </assignedEntity>
+                      </performer>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE01.00.008.00" displayName="电子申请单编号" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+                      <value xsi:type="ST">91425</value>
+                    </observation>
+                  </entryRelationship>
+                  <entryRelationship typeCode="COMP">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="DE08.50.056.00" displayName="处方药品组号" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录"/>
+                      <value xsi:type="ST">91425</value>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

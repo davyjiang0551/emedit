@@ -1,0 +1,80 @@
+.emedit-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  background: #fafafa;
+  flex-wrap: wrap;
+}
+
+.toolbar-group {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.toolbar-group + .toolbar-group {
+  border-left: 1px solid #e0e0e0;
+  padding-left: 0.5rem;
+}
+
+.emedit-toolbar button {
+  padding: 0.25rem 0.5rem;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: #333;
+  min-width: 2rem;
+  position: relative;
+}
+
+.emedit-toolbar button::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+  z-index: 1000;
+}
+
+.emedit-toolbar button:hover::after {
+  opacity: 1;
+}
+
+.emedit-toolbar button:hover {
+  background: #e8e8e8;
+}
+
+.emedit-toolbar button.is-active {
+  background: #e3f0ff;
+  border-color: #4a90e2;
+  color: #1a6bc4;
+}
+
+.toolbar-group--ai {
+  margin-left: auto;
+  border-left: none !important;
+  padding-left: 0 !important;
+}
+
+.btn-ai {
+  background: #f0f4ff !important;
+  border: 1px solid #c7d7f5 !important;
+  color: #3b5fc0 !important;
+  font-weight: 500;
+}
+
+.btn-ai:hover {
+  background: #dce8ff !important;
+}
