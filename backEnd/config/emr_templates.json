@@ -1,15 +1,15 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "templates": [
     {
       "id": "outpatient",
       "name": "门(急)诊病历",
       "code": "C0002",
       "sections": [
-        { "key": "allergies",      "displayName": "过敏史",   "loincCode": "48765-2", "required": false, "order": 1 },
-        { "key": "chiefComplaint", "displayName": "主诉",     "loincCode": "10154-3", "required": true,  "order": 2 },
-        { "key": "presentIllness", "displayName": "现病史",   "loincCode": "10164-2", "required": true,  "order": 3 },
-        { "key": "pastHistory",    "displayName": "既往史",   "loincCode": "11348-0", "required": false, "order": 4 },
+        { "key": "chiefComplaint", "displayName": "主诉",     "loincCode": "10154-3", "required": true,  "order": 1 },
+        { "key": "presentIllness", "displayName": "现病史",   "loincCode": "10164-2", "required": true,  "order": 2 },
+        { "key": "pastHistory",    "displayName": "既往史",   "loincCode": "11348-0", "required": false, "order": 3 },
+        { "key": "allergies",      "displayName": "过敏史",   "loincCode": "48765-2", "required": false, "order": 4 },
         { "key": "physicalExam",   "displayName": "体格检查", "loincCode": "29545-1", "required": true,  "order": 5 },
         { "key": "auxiliaryExam",  "displayName": "辅助检查", "loincCode": "30954-2", "required": false, "order": 6 },
         { "key": "diagnosis",      "displayName": "诊断",     "loincCode": "29548-5", "required": true,  "order": 7 },
@@ -24,14 +24,16 @@
         { "key": "chiefComplaint",    "displayName": "主诉",     "loincCode": "10154-3", "required": true,  "order": 1 },
         { "key": "presentIllness",    "displayName": "现病史",   "loincCode": "10164-2", "required": true,  "order": 2 },
         { "key": "pastHistory",       "displayName": "既往史",   "loincCode": "11348-0", "required": true,  "order": 3 },
-        { "key": "personalHistory",   "displayName": "个人史",   "loincCode": "29762-2", "required": false, "order": 4 },
-        { "key": "familyHistory",     "displayName": "家族史",   "loincCode": "10157-6", "required": false, "order": 5 },
-        { "key": "allergies",         "displayName": "过敏史",   "loincCode": "48765-2", "required": false, "order": 6 },
-        { "key": "vitalSigns",        "displayName": "生命体征", "loincCode": "8716-3",  "required": true,  "order": 7 },
-        { "key": "physicalExam",      "displayName": "体格检查", "loincCode": "29545-1", "required": true,  "order": 8 },
-        { "key": "auxiliaryExam",     "displayName": "辅助检查", "loincCode": "30954-2", "required": false, "order": 9 },
-        { "key": "initialDiagnosis",  "displayName": "初步诊断", "loincCode": "29548-5", "required": true,  "order": 10 },
-        { "key": "treatmentPlan",     "displayName": "诊疗计划", "loincCode": "18776-5", "required": true,  "order": 11 }
+        { "key": "immunizationHistory","displayName": "预防接种史","loincCode": "11369-6", "required": false, "order": 4 },
+        { "key": "transfusionHistory","displayName": "输血史",   "loincCode": "56836-0", "required": false, "order": 5 },
+        { "key": "personalHistory",   "displayName": "个人史",   "loincCode": "29762-2", "required": false, "order": 6 },
+        { "key": "menstrualHistory",  "displayName": "月经史",   "loincCode": "49033-4", "required": false, "order": 7 },
+        { "key": "familyHistory",     "displayName": "家族史",   "loincCode": "10157-6", "required": false, "order": 8 },
+        { "key": "vitalSigns",        "displayName": "生命体征", "loincCode": "8716-3",  "required": true,  "order": 9 },
+        { "key": "physicalExam",      "displayName": "体格检查", "loincCode": "29545-1", "required": true,  "order": 10 },
+        { "key": "auxiliaryExam",     "displayName": "辅助检查", "loincCode": "",        "required": false, "order": 11 },
+        { "key": "initialDiagnosis",  "displayName": "初步诊断", "loincCode": "11450-4", "required": true,  "order": 12 },
+        { "key": "treatmentPlan",     "displayName": "诊疗计划", "loincCode": "18776-5", "required": true,  "order": 13 }
       ]
     },
     {
@@ -39,12 +41,9 @@
       "name": "首次病程记录",
       "code": "C0037",
       "sections": [
-        { "key": "chiefComplaint",    "displayName": "主诉",     "loincCode": "10154-3", "required": true,  "order": 1 },
-        { "key": "caseFeatures",      "displayName": "病例特点", "loincCode": "10164-2", "required": true,  "order": 2 },
-        { "key": "diagnosisBasis",    "displayName": "诊断依据", "loincCode": "29548-5", "required": true,  "order": 3 },
-        { "key": "differentialDx",    "displayName": "鉴别诊断", "loincCode": "29548-5", "required": false, "order": 4 },
-        { "key": "initialDiagnosis",  "displayName": "初步诊断", "loincCode": "29548-5", "required": true,  "order": 5 },
-        { "key": "treatmentPlan",     "displayName": "诊疗计划", "loincCode": "18776-5", "required": true,  "order": 6 }
+        { "key": "chiefComplaint",   "displayName": "主诉",     "loincCode": "10154-3", "required": true,  "order": 1 },
+        { "key": "diagnosis",        "displayName": "诊断",     "loincCode": "29548-5", "required": true,  "order": 2 },
+        { "key": "treatmentPlan",    "displayName": "诊疗计划", "loincCode": "18776-5", "required": true,  "order": 3 }
       ]
     },
     {
@@ -52,10 +51,10 @@
       "name": "日常病程记录",
       "code": "C0038",
       "sections": [
-        { "key": "hospitalCourse",    "displayName": "住院病程", "loincCode": "8648-8",  "required": true,  "order": 1 },
-        { "key": "diagnosis",         "displayName": "诊断",     "loincCode": "29548-5", "required": false, "order": 2 },
-        { "key": "medication",        "displayName": "用药情况", "loincCode": "10160-0", "required": false, "order": 3 },
-        { "key": "treatmentPlan",     "displayName": "诊疗计划", "loincCode": "18776-5", "required": false, "order": 4 }
+        { "key": "problemList",      "displayName": "病情变化", "loincCode": "11450-4", "required": true,  "order": 1 },
+        { "key": "diagnosis",        "displayName": "诊断",     "loincCode": "29548-5", "required": false, "order": 2 },
+        { "key": "treatmentPlan",    "displayName": "诊疗计划", "loincCode": "18776-5", "required": false, "order": 3 },
+        { "key": "medication",       "displayName": "用药情况", "loincCode": "10160-0", "required": false, "order": 4 }
       ]
     },
     {
@@ -63,9 +62,10 @@
       "name": "上级医师查房记录",
       "code": "C0039",
       "sections": [
-        { "key": "roundRecord",       "displayName": "查房记录", "loincCode": "11506-3", "required": true,  "order": 1 },
-        { "key": "diagnosis",         "displayName": "诊断",     "loincCode": "29548-5", "required": false, "order": 2 },
-        { "key": "treatmentPlan",     "displayName": "诊疗计划", "loincCode": "18776-5", "required": false, "order": 3 }
+        { "key": "assessmentNote",   "displayName": "查房记录", "loincCode": "51848-0", "required": true,  "order": 1 },
+        { "key": "diagnosis",        "displayName": "诊断",     "loincCode": "29548-5", "required": false, "order": 2 },
+        { "key": "medication",       "displayName": "用药情况", "loincCode": "10160-0", "required": false, "order": 3 },
+        { "key": "treatmentPlan",    "displayName": "诊疗计划", "loincCode": "18776-5", "required": false, "order": 4 }
       ]
     },
     {
@@ -73,12 +73,11 @@
       "name": "交接班记录",
       "code": "C0041",
       "sections": [
-        { "key": "chiefComplaint",    "displayName": "主诉",         "loincCode": "10154-3", "required": true,  "order": 1 },
-        { "key": "admissionStatus",   "displayName": "入院情况",     "loincCode": "10164-2", "required": true,  "order": 2 },
-        { "key": "admissionDiagnosis","displayName": "入院诊断",     "loincCode": "29548-5", "required": true,  "order": 3 },
-        { "key": "currentStatus",     "displayName": "目前情况",     "loincCode": "10164-2", "required": true,  "order": 4 },
-        { "key": "currentDiagnosis",  "displayName": "目前诊断",     "loincCode": "29548-5", "required": false, "order": 5 },
-        { "key": "handoverPlan",      "displayName": "接班诊疗计划", "loincCode": "18776-5", "required": true,  "order": 6 }
+        { "key": "chiefComplaint",    "displayName": "主诉",       "loincCode": "10154-3", "required": true,  "order": 1 },
+        { "key": "admissionDiagnosis","displayName": "入院诊断",   "loincCode": "46241-6", "required": true,  "order": 2 },
+        { "key": "currentDiagnosis",  "displayName": "目前诊断",   "loincCode": "29548-5", "required": false, "order": 3 },
+        { "key": "handoverPlan",      "displayName": "诊疗计划",   "loincCode": "18776-5", "required": true,  "order": 4 },
+        { "key": "hospitalCourse",    "displayName": "住院经过",   "loincCode": "8648-8",  "required": true,  "order": 5 }
       ]
     },
     {
@@ -86,13 +85,14 @@
       "name": "出院小结",
       "code": "C0053",
       "sections": [
-        { "key": "admissionStatus",   "displayName": "入院情况",     "loincCode": "10164-2", "required": true,  "order": 1 },
-        { "key": "admissionDiagnosis","displayName": "入院诊断",     "loincCode": "29548-5", "required": true,  "order": 2 },
-        { "key": "hospitalCourse",    "displayName": "诊疗经过",     "loincCode": "8648-8",  "required": true,  "order": 3 },
-        { "key": "auxiliaryExam",     "displayName": "阳性辅助检查", "loincCode": "30954-2", "required": false, "order": 4 },
-        { "key": "dischargeDiagnosis","displayName": "出院诊断",     "loincCode": "11535-2", "required": true,  "order": 5 },
-        { "key": "dischargeStatus",   "displayName": "出院情况",     "loincCode": "8648-8",  "required": false, "order": 6 },
-        { "key": "dischargeOrder",    "displayName": "出院医嘱",     "loincCode": "46209-3", "required": false, "order": 7 }
+        { "key": "problemList",       "displayName": "主要诊断",   "loincCode": "11450-4", "required": true,  "order": 1 },
+        { "key": "admissionDiagnosis","displayName": "入院诊断",   "loincCode": "46241-6", "required": true,  "order": 2 },
+        { "key": "dischargeDiagnosis","displayName": "出院诊断",   "loincCode": "11535-2", "required": true,  "order": 3 },
+        { "key": "surgeryHistory",    "displayName": "手术史",     "loincCode": "47519-4", "required": false, "order": 4 },
+        { "key": "treatmentPlan",     "displayName": "诊疗计划",   "loincCode": "18776-5", "required": false, "order": 5 },
+        { "key": "hospitalCourse",    "displayName": "住院经过",   "loincCode": "8648-8",  "required": true,  "order": 6 },
+        { "key": "dischargeOrder",    "displayName": "出院医嘱",   "loincCode": "46209-3", "required": false, "order": 7 },
+        { "key": "auxiliaryExam",     "displayName": "辅助检查",   "loincCode": "30954-2", "required": false, "order": 8 }
       ]
     },
     {
@@ -100,13 +100,11 @@
       "name": "出院记录",
       "code": "C0049",
       "sections": [
-        { "key": "admissionStatus",   "displayName": "入院情况",   "loincCode": "10164-2", "required": true,  "order": 1 },
-        { "key": "admissionDiagnosis","displayName": "入院诊断",   "loincCode": "29548-5", "required": true,  "order": 2 },
-        { "key": "hospitalCourse",    "displayName": "诊疗经过",   "loincCode": "8648-8",  "required": true,  "order": 3 },
-        { "key": "auxiliaryExam",     "displayName": "阳性辅助检查","loincCode": "30954-2", "required": false, "order": 4 },
-        { "key": "dischargeStatus",   "displayName": "出院情况",   "loincCode": "8648-8",  "required": false, "order": 5 },
-        { "key": "dischargeDiagnosis","displayName": "出院诊断",   "loincCode": "11535-2", "required": true,  "order": 6 },
-        { "key": "dischargeOrder",    "displayName": "出院医嘱",   "loincCode": "46209-3", "required": false, "order": 7 }
+        { "key": "problemList",       "displayName": "诊断列表",   "loincCode": "11450-4", "required": true,  "order": 1 },
+        { "key": "dischargeDiagnosis","displayName": "出院主要诊断","loincCode": "11535-2", "required": true,  "order": 2 },
+        { "key": "hospitalCourse",    "displayName": "住院经过",   "loincCode": "8648-8",  "required": true,  "order": 3 },
+        { "key": "dischargeOrder",    "displayName": "出院医嘱",   "loincCode": "46209-3", "required": false, "order": 4 },
+        { "key": "dischargeStatus",   "displayName": "出院情况",   "loincCode": "11535-2", "required": false, "order": 5 }
       ]
     },
     {
@@ -114,13 +112,19 @@
       "name": "住院病案首页",
       "code": "C0032",
       "sections": [
-        { "key": "admissionDiagnosis","displayName": "入院诊断",   "loincCode": "29548-5", "required": true,  "order": 1 },
-        { "key": "dischargeDiagnosis","displayName": "出院诊断",   "loincCode": "11535-2", "required": true,  "order": 2 },
-        { "key": "hospitalCourse",    "displayName": "住院经过",   "loincCode": "8648-8",  "required": true,  "order": 3 },
-        { "key": "surgeryRecord",     "displayName": "手术记录",   "loincCode": "11504-8", "required": false, "order": 4 },
-        { "key": "auxiliaryExam",     "displayName": "辅助检查",   "loincCode": "30954-2", "required": false, "order": 5 },
+        { "key": "vitalSigns",        "displayName": "生命体征",   "loincCode": "8716-3",  "required": false, "order": 1 },
+        { "key": "diagnosis",         "displayName": "诊断",       "loincCode": "29548-5", "required": true,  "order": 2 },
+        { "key": "problemList",       "displayName": "问题列表",   "loincCode": "11450-4", "required": true,  "order": 3 },
+        { "key": "referralReason",    "displayName": "转诊原因",   "loincCode": "42349-1", "required": false, "order": 4 },
+        { "key": "dischargeDiagnosis","displayName": "出院诊断",   "loincCode": "11535-2", "required": true,  "order": 5 },
         { "key": "allergies",         "displayName": "过敏史",     "loincCode": "48765-2", "required": false, "order": 6 },
-        { "key": "vitalSigns",        "displayName": "生命体征",   "loincCode": "8716-3",  "required": false, "order": 7 }
+        { "key": "auxiliaryExam",     "displayName": "辅助检查",   "loincCode": "30954-2", "required": false, "order": 7 },
+        { "key": "surgeryHistory",    "displayName": "手术史",     "loincCode": "47519-4", "required": false, "order": 8 },
+        { "key": "hospitalizationHistory","displayName": "住院史", "loincCode": "11336-5", "required": false, "order": 9 },
+        { "key": "hospitalCourse",    "displayName": "住院经过",   "loincCode": "8648-8",  "required": true,  "order": 10 },
+        { "key": "adminInfo",         "displayName": "行政信息",   "loincCode": "",        "required": false, "order": 11 },
+        { "key": "treatmentPlan",     "displayName": "诊疗计划",   "loincCode": "18776-5", "required": false, "order": 12 },
+        { "key": "paymentInfo",       "displayName": "费用信息",   "loincCode": "48768-6", "required": false, "order": 13 }
       ]
     },
     {
@@ -128,8 +132,8 @@
       "name": "住院医嘱",
       "code": "C0052",
       "sections": [
-        { "key": "providerOrders",    "displayName": "医嘱内容",   "loincCode": "46209-3", "required": true,  "order": 1 },
-        { "key": "vitalSigns",        "displayName": "生命体征",   "loincCode": "8716-3",  "required": false, "order": 2 }
+        { "key": "vitalSigns",        "displayName": "生命体征",   "loincCode": "8716-3",  "required": false, "order": 1 },
+        { "key": "providerOrders",    "displayName": "医嘱内容",   "loincCode": "46209-3", "required": true,  "order": 2 }
       ]
     }
   ]

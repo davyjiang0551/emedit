@@ -33,22 +33,32 @@ function App() {
   const [saving, setSaving] = useState(false)
   const [templates, setTemplates] = useState<TemplateInfo[]>([])
   const [templateId, setTemplateId] = useState('outpatient')
-  const [sections, setSections] = useState<SectionConfig[]>([])
+  const [sections, setSections] = useState<SectionConfig[] | null>(null)
 
   // 加载病历类型列表
   useEffect(() => {
     fetch(`${API}/templates`)
       .then(r => r.json())
-      .then(d => setTemplates(d.templates))
-      .catch(() => {})
+      .then(d => {
+        console.log('[App] templates loaded:', d.templates?.length)
+        setTemplates(d.templates)
+      })
+      .catch(e => console.error('[App] templates load error:', e))
   }, [])
 
   // 加载当前病历类型的节点配置
   useEffect(() => {
+    setSections(null)
     fetch(`${API}/templates/${templateId}`)
       .then(r => r.json())
-      .then(d => setSections(d.sections ?? []))
-      .catch(() => {})
+      .then(d => {
+        console.log('[App] sections loaded:', d.sections?.length)
+        setSections(d.sections ?? [])
+      })
+      .catch(e => {
+        console.error('[App] sections load error:', e)
+        setSections([])
+      })
   }, [templateId])
 
   const handleEvent = (event: EmEditEvent) => {
@@ -101,13 +111,17 @@ function App() {
         </div>
       </header>
       <main className="emr-main">
-        <EmEdit
-          key={templateId}
-          context={mockContext}
-          onEvent={handleEvent}
-          editorRef={editorRef}
-          sections={sections.length > 0 ? sections : undefined}
-        />
+        {sections === null ? (
+          <div className="emedit-loading">加载中…</div>
+        ) : (
+          <EmEdit
+            key={templateId}
+            context={mockContext}
+            onEvent={handleEvent}
+            editorRef={editorRef}
+            sections={sections}
+          />
+        )}
       </main>
     </div>
   )

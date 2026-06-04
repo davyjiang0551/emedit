@@ -19,11 +19,11 @@ export default function Toolbar({ editor }: ToolbarProps) {
     const nodes = doc.content ?? []
     for (let i = 0; i < nodes.length; i++) {
       const node = nodes[i]
-      const headingText = node.content?.map((c: { text?: string }) => c.text ?? '').join('') ?? ''
+      const headingText = node.content?.map((c: any) => c.text ?? '').join('') ?? ''
       if (node.type === 'heading' && headingText === '主诉') {
         const next = nodes[i + 1]
         if (next?.type === 'paragraph') {
-          chiefComplaint = next.content?.map((c: { text?: string }) => c.text ?? '').join('') ?? ''
+          chiefComplaint = next.content?.map((c: any) => c.text ?? '').join('') ?? ''
         }
         break
       }

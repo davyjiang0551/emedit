@@ -43,19 +43,8 @@ function buildInitialContent(sections: SectionConfig[]) {
   }
 }
 
-const DEFAULT_SECTIONS: SectionConfig[] = [
-  { key: 'chiefComplaint', displayName: '主诉',   order: 1 },
-  { key: 'presentIllness', displayName: '现病史', order: 2 },
-  { key: 'pastHistory',    displayName: '既往史', order: 3 },
-  { key: 'allergies',      displayName: '过敏史', order: 4 },
-  { key: 'physicalExam',   displayName: '体格检查', order: 5 },
-  { key: 'auxiliaryExam',  displayName: '辅助检查', order: 6 },
-  { key: 'diagnosis',      displayName: '诊断',   order: 7 },
-  { key: 'treatmentPlan',  displayName: '处理意见', order: 8 },
-]
-
 export default function EmEdit({ context: _context, onEvent: _onEvent, editorRef, sections }: EmEditProps) {
-  const activeSections = sections && sections.length > 0 ? sections : DEFAULT_SECTIONS
+  const activeSections = sections && sections.length > 0 ? sections : []
 
   const editor = useEditor({
     extensions: [
