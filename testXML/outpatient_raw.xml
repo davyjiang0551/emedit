@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emEditDocument templateId="outpatient" createdAt="20260605114740">
+  <doc>
+    <prefixedParagraph prefix="主诉：">
+      <text>反复咳嗽、咳痰1月余</text>
+    </prefixedParagraph>
+    <prefixedParagraph prefix="现病史：">
+      <text>患者1月前无明显诱因出现咳嗽，伴咳白色粘痰，夜间加重，影响睡眠</text>
+    </prefixedParagraph>
+    <prefixedParagraph prefix="既往史：">
+      <text>既往体健，否认高血压、糖尿病病史</text>
+    </prefixedParagraph>
+    <prefixedParagraph prefix="过敏史：">
+      <text>否认药物、食物过敏史</text>
+    </prefixedParagraph>
+    <prefixedParagraph prefix="体格检查：">
+      <text/>
+    </prefixedParagraph>
+    <prefixedParagraph prefix="辅助检查：">
+      <text/>
+    </prefixedParagraph>
+    <prefixedParagraph prefix="诊断：">
+      <text/>
+    </prefixedParagraph>
+    <prefixedParagraph prefix="处理意见：">
+      <text/>
+    </prefixedParagraph>
+  </doc>
+</emEditDocument>

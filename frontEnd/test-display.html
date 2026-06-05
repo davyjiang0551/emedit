@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Display Test</title>
+  <style>
+    .btn-save {
+      padding: 0.4rem 1rem;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      cursor: pointer;
+      border: 1px solid #d0d0d0;
+      background: #fff;
+    }
+    .template-select {
+      padding: 0.35rem 0.75rem;
+      border: 1px solid #d0d0d0;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      background: #fff;
+      cursor: pointer;
+      min-width: 160px;
+    }
+  </style>
+</head>
+<body>
+  <h1>UI元素测试</h1>
+
+  <h2>按钮测试</h2>
+  <button class="btn-save">保存 XML</button>
+  <button class="btn-save" disabled>保存中...</button>
+
+  <h2>下拉框测试</h2>
+  <select class="template-select">
+    <option value="outpatient">门(急)诊病历</option>
+    <option value="admission">入院记录</option>
+  </select>
+
+  <script>
+    console.log('页面加载成功');
+  </script>
+</body>
+</html>

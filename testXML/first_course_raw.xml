@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emEditDocument templateId="first_course" createdAt="20260604213626">
+  <doc>
+    <prefixedParagraph prefix="主诉：">
+      <text>咳嗽</text>
+    </prefixedParagraph>
+    <prefixedParagraph prefix="诊断：">
+      <text>支气管炎</text>
+    </prefixedParagraph>
+    <prefixedParagraph prefix="诊疗计划：">
+      <text>物疗</text>
+    </prefixedParagraph>
+    <paragraph/>
+  </doc>
+</emEditDocument>

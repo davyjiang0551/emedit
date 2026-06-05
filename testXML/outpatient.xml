@@ -3,51 +3,51 @@
   <realmCode code="CN"/>
   <typeId extension="POCD_MT000040" root="2.16.840.1.113883.1.3"/>
   <templateId root="2.16.156.10011.2.1.1.22"/>
-  <id extension="7f97c495e5764479b673" root="2.16.156.10011.1.1"/>
+  <id extension="4a263ca704e4413c817e" root="2.16.156.10011.1.1"/>
   <code code="C0002" codeSystem="2.16.156.10011.2.4" codeSystemName="卫生信息共享文档规范编码体系"/>
   <title>门(急)诊病历</title>
-  <effectiveTime value="20260604142936"/>
+  <effectiveTime value="20260605114740"/>
   <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="正常访问保密级别"/>
   <languageCode code="zh-CN"/>
   <setId/>
   <versionNumber/>
   <recordTarget contextControlCode="OP" typeCode="RCT">
     <patientRole classCode="PAT">
-      <id extension="NA" root="2.16.156.10011.1.11"/>
-      <id extension="0" root="2.16.156.10011.1.24"/>
+      <id extension="E20260605002" root="2.16.156.10011.1.11"/>
+      <id extension="42" root="2.16.156.10011.1.24"/>
       <patient classCode="PSN" determinerCode="INSTANCE">
-        <id extension="NA" root="2.16.156.10011.1.3"/>
-        <name>NA</name>
-        <administrativeGenderCode code="0" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)" displayName="未知的性别"/>
-        <birthTime value="19000101"/>
-        <age unit="岁" value="0"/>
+        <id extension="李明" root="2.16.156.10011.1.3"/>
+        <name>李明</name>
+        <administrativeGenderCode code="1" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)" displayName="男性"/>
+        <birthTime value="19840101"/>
+        <age unit="岁" value="42"/>
       </patient>
       <providerOrganization>
         <id root="2.16.156.10011.1.26"/>
-        <name>NA</name>
+        <name>呼吸内科</name>
         <asOrganizationPartOf>
           <wholeOrganization>
-            <id extension="NA" root="2.16.156.10011.1.5"/>
-            <name>NA</name>
+            <id extension="E20260605002" root="2.16.156.10011.1.5"/>
+            <name>呼吸内科</name>
           </wholeOrganization>
         </asOrganizationPartOf>
       </providerOrganization>
     </patientRole>
   </recordTarget>
   <author contextControlCode="OP" typeCode="AUT">
-    <time value="20260604142936"/>
+    <time value="20260605114740"/>
     <assignedAuthor classCode="ASSIGNED">
-      <id extension="NA" root="2.16.156.10011.1.7"/>
+      <id extension="张医生" root="2.16.156.10011.1.7"/>
       <assignedPerson>
-        <name>NA</name>
+        <name>张医生</name>
       </assignedPerson>
     </assignedAuthor>
   </author>
   <custodian typeCode="CST">
     <assignedCustodian classCode="ASSIGNED">
       <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
-        <id extension="NA" root="2.16.156.10011.1.5"/>
-        <name>NA</name>
+        <id extension="E20260605002" root="2.16.156.10011.1.5"/>
+        <name>呼吸内科</name>
       </representedCustodianOrganization>
     </assignedCustodian>
   </custodian>
@@ -55,10 +55,10 @@
     <time/>
     <signatureCode/>
     <assignedEntity>
-      <id extension="NA" root="2.16.156.10011.1.4"/>
+      <id extension="张医生" root="2.16.156.10011.1.4"/>
       <code displayName="责任医生"/>
       <assignedPerson>
-        <name>NA</name>
+        <name>张医生</name>
       </assignedPerson>
     </assignedEntity>
   </legalAuthenticator>
@@ -73,24 +73,12 @@
     <structuredBody>
       <component>
         <section>
-          <code code="48765-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Allergies adverse reactions alerts"/>
-          <text/>
-          <entry>
-            <observation classCode="OBS" moodCode="EVN">
-              <code code="DE02.10.022.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="过敏史"/>
-              <value xsi:type="ST">2周前开始咳嗽，一直不见好转，</value>
-            </observation>
-          </entry>
-        </section>
-      </component>
-      <component>
-        <section>
           <code code="10154-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="CHIEF COMPLAINT"/>
           <text/>
           <entry>
             <observation classCode="OBS" moodCode="EVN">
               <code code="DE04.01.119.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="主诉"/>
-              <value xsi:type="ST">连续咳嗽2周，夜晚加重</value>
+              <value xsi:type="ST">反复咳嗽、咳痰1月余</value>
             </observation>
           </entry>
         </section>
@@ -102,7 +90,7 @@
           <entry>
             <observation classCode="OBS" moodCode="EVN">
               <code code="DE02.10.071.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="现病史"/>
-              <value xsi:type="ST">NA</value>
+              <value xsi:type="ST">患者1月前无明显诱因出现咳嗽，伴咳白色粘痰，夜间加重，影响睡眠</value>
             </observation>
           </entry>
         </section>
@@ -114,7 +102,19 @@
           <entry>
             <observation classCode="OBS" moodCode="EVN">
               <code code="DE02.10.099.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="既往史"/>
-              <value xsi:type="ST">NA</value>
+              <value xsi:type="ST">既往体健，否认高血压、糖尿病病史</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <code code="48765-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Allergies adverse reactions alerts"/>
+          <text/>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <code code="DE02.10.022.00" codeSystem="2.16.156.10011.2.2.1" codeSystemName="卫生信息数据元目录" displayName="过敏史"/>
+              <value xsi:type="ST">否认药物、食物过敏史</value>
             </observation>
           </entry>
         </section>

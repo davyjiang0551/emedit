@@ -1,6 +1,7 @@
 import { useRef, useState, useEffect } from 'react'
 import type { Editor } from '@tiptap/core'
 import EmEdit from './emEdit/components/EmEdit'
+import type { PatientInfo } from './emEdit/components/EmEdit'
 import type { EmEditContext, EmEditEvent } from './shared/types'
 import './App.css'
 
@@ -34,6 +35,14 @@ function App() {
   const [templates, setTemplates] = useState<TemplateInfo[]>([])
   const [templateId, setTemplateId] = useState('outpatient')
   const [sections, setSections] = useState<SectionConfig[] | null>(null)
+  const [patientInfo, setPatientInfo] = useState<PatientInfo>({
+    name: '张三',
+    gender: '男',
+    age: '45',
+    encounterId: 'encounter-001',
+  })
+  const [department, setDepartment] = useState('内科')
+  const [doctorName, setDoctorName] = useState('李医生')
 
   // 加载病历类型列表
   useEffect(() => {
@@ -73,7 +82,16 @@ function App() {
       const res = await fetch(`${API}/xml/save`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ content: editor.getJSON(), template_id: templateId }),
+        body: JSON.stringify({
+          content: editor.getJSON(),
+          template_id: templateId,
+          patient_name: patientInfo.name,
+          patient_gender: patientInfo.gender,
+          patient_age: patientInfo.age,
+          encounter_id: patientInfo.encounterId,
+          department: department,
+          doctor_name: doctorName,
+        }),
       })
       const data = await res.json()
       if (data.success) alert(`已保存：\n${data.cda_path}\n${data.raw_path}`)
@@ -88,9 +106,45 @@ function App() {
     <div className="app">
       <header className="emr-header">
         <div className="patient-info">
-          <span className="patient-name">张三</span>
-          <span className="patient-meta">男 · 45岁</span>
-          <span className="encounter-id">就诊号：encounter-001</span>
+          <input
+            className="patient-input patient-name"
+            value={patientInfo.name}
+            onChange={e => setPatientInfo({ ...patientInfo, name: e.target.value })}
+            placeholder="姓名"
+          />
+          <select
+            className="patient-input patient-gender"
+            value={patientInfo.gender}
+            onChange={e => setPatientInfo({ ...patientInfo, gender: e.target.value })}
+          >
+            <option value="男">男</option>
+            <option value="女">女</option>
+          </select>
+          <input
+            className="patient-input patient-age"
+            value={patientInfo.age}
+            onChange={e => setPatientInfo({ ...patientInfo, age: e.target.value })}
+            placeholder="年龄"
+          />
+          <span className="patient-meta">岁</span>
+          <input
+            className="patient-input patient-encounter"
+            value={patientInfo.encounterId}
+            onChange={e => setPatientInfo({ ...patientInfo, encounterId: e.target.value })}
+            placeholder="就诊号"
+          />
+          <input
+            className="patient-input patient-department"
+            value={department}
+            onChange={e => setDepartment(e.target.value)}
+            placeholder="科室"
+          />
+          <input
+            className="patient-input patient-doctor"
+            value={doctorName}
+            onChange={e => setDoctorName(e.target.value)}
+            placeholder="医生"
+          />
         </div>
         <div className="header-center">
           <label className="template-label">病历类型：</label>
@@ -120,6 +174,7 @@ function App() {
             onEvent={handleEvent}
             editorRef={editorRef}
             sections={sections}
+            patientInfo={patientInfo}
           />
         )}
       </main>

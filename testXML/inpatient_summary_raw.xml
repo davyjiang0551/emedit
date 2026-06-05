@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emEditDocument templateId="inpatient_summary" createdAt="20260604213650">
+  <doc>
+    <prefixedParagraph prefix="生命体征："/>
+    <prefixedParagraph prefix="诊断："/>
+    <prefixedParagraph prefix="问题列表："/>
+    <prefixedParagraph prefix="转诊原因："/>
+    <prefixedParagraph prefix="出院诊断："/>
+    <prefixedParagraph prefix="过敏史："/>
+    <prefixedParagraph prefix="辅助检查："/>
+    <prefixedParagraph prefix="手术史："/>
+    <prefixedParagraph prefix="住院史："/>
+    <prefixedParagraph prefix="住院经过："/>
+    <prefixedParagraph prefix="行政信息："/>
+    <prefixedParagraph prefix="诊疗计划："/>
+    <prefixedParagraph prefix="费用信息："/>
+    <paragraph/>
+  </doc>
+</emEditDocument>

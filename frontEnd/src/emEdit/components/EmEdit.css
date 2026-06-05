@@ -7,6 +7,36 @@
   overflow: hidden;
 }
 
+.emedit-patient-info {
+  display: flex;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: #f9f9f9;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 14px;
+}
+
+.emedit-patient-info label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #555;
+}
+
+.emedit-patient-info input,
+.emedit-patient-info select {
+  padding: 0.3rem 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+}
+
+.emedit-patient-info input:focus,
+.emedit-patient-info select:focus {
+  border-color: #4a90e2;
+}
+
 .emedit-content {
   flex: 1;
   padding: 1.5rem;
@@ -23,26 +53,62 @@
 
 /* 带前缀的段落节点 */
 .emedit-content .tiptap p.prefixed-paragraph {
-  display: flex;
-  align-items: baseline;
   margin: 0.75rem 0;
   line-height: 1.8;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #d0d0d0;
 }
 
 .emedit-content .tiptap p.prefixed-paragraph .pp-label {
-  flex-shrink: 0;
+  display: inline;
   color: #555555;
   font-weight: 600;
   user-select: none;
   cursor: default;
   white-space: nowrap;
+  margin-right: 0.5em;
 }
 
 .emedit-content .tiptap p.prefixed-paragraph .pp-body {
-  flex: 1;
-  min-width: 0;
+  display: inline !important;
   outline: none;
   color: #000000;
+  white-space: pre-wrap;
+  word-break: break-word;
+  vertical-align: baseline;
+}
+
+/* ProseMirror 在空 contentDOM 中插入 <br>，隐藏它避免换行 */
+.emedit-content .tiptap p.prefixed-paragraph .pp-body > br:only-child {
+  display: none;
+}
+
+/* ✦ 紧跟文字后，inline 流布局 */
+.emedit-content .tiptap p.prefixed-paragraph .pp-ai-btn {
+  display: inline !important;
+  margin-left: 0.5em;
+  color: #bbb;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s;
+  font-size: 0.85em;
+}
+
+.emedit-content .tiptap p.prefixed-paragraph .pp-ai-btn::after {
+  content: '✦';
+}
+
+.emedit-content .tiptap p.prefixed-paragraph .pp-ai-btn:hover {
+  color: #333;
+}
+
+.emedit-content .tiptap p.prefixed-paragraph .pp-ai-btn.loading {
+  animation: ai-working 1s ease-in-out infinite;
+}
+
+@keyframes ai-working {
+  0%, 100% { color: #bbb; }
+  50% { color: #4a90e2; }
 }
 
 /* 空内容时的占位提示 */

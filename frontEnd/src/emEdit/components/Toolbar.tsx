@@ -1,12 +1,14 @@
 import { useState, useRef } from 'react'
 import type { Editor } from '@tiptap/core'
+import type { PatientInfo } from './EmEdit'
 import './Toolbar.css'
 
 interface ToolbarProps {
   editor: Editor | null
+  patientInfo: PatientInfo
 }
 
-export default function Toolbar({ editor }: ToolbarProps) {
+export default function Toolbar({ editor, patientInfo }: ToolbarProps) {
   const [aiLoading, setAiLoading] = useState(false)
   const colorInputRef = useRef<HTMLInputElement>(null)
   const imageInputRef = useRef<HTMLInputElement>(null)
@@ -14,82 +16,53 @@ export default function Toolbar({ editor }: ToolbarProps) {
   if (!editor) return null
 
   const handleAiGenerate = async () => {
-    const doc = editor.getJSON()
-    let chiefComplaint = ''
-    const nodes = doc.content ?? []
-    for (let i = 0; i < nodes.length; i++) {
-      const node = nodes[i]
-      const headingText = node.content?.map((c: any) => c.text ?? '').join('') ?? ''
-      if (node.type === 'heading' && headingText === '主诉') {
-        const next = nodes[i + 1]
-        if (next?.type === 'paragraph') {
-          chiefComplaint = next.content?.map((c: any) => c.text ?? '').join('') ?? ''
-        }
-        break
+    // 提取所有分段内容
+    const sections: { key: string; content: string }[] = []
+    editor.state.doc.forEach((node) => {
+      if (node.type.name === 'prefixedParagraph') {
+        const prefix = node.attrs.prefix as string
+        sections.push({ key: prefix.replace(/：$/, ''), content: node.textContent })
       }
-    }
-    if (!chiefComplaint.trim()) { alert('请先填写主诉内容'); return }
+    })
+    if (sections.length === 0) { alert('编辑器内容为空'); return }
+
+    const patientText = `姓名：${patientInfo.name}\n性别：${patientInfo.gender}\n年龄：${patientInfo.age}\n就诊号：${patientInfo.encounterId}`
+    const preview = `【患者信息】\n${patientText}\n\n` + sections.map(s => `【${s.key}】\n${s.content || '（空）'}`).join('\n\n')
+    const confirmed = window.confirm(`即将发送给 AI 的内容：\n\n${preview}\n\n确认发送？`)
+    if (!confirmed) return
+
     setAiLoading(true)
     try {
-      const response = await fetch('http://localhost:8000/api/ai/complete/stream', {
+      const response = await fetch('http://localhost:8000/api/ai/enhance/all', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ chief_complaint: chiefComplaint }),
+        body: JSON.stringify({ sections, patient_info: patientInfo }),
       })
-      if (!response.body) return
+      if (!response.ok) throw new Error(`服务器错误：${response.status}`)
+      const data = await response.json()
+      if (!data.sections?.length) return
 
-      // 定位现病史节点
-      let targetPos = -1
-      editor.state.doc.descendants((node, pos) => {
-        if (node.type.name === 'heading' && node.textContent === '现病史') {
-          targetPos = pos + node.nodeSize
-        }
+      const resultMap = new Map<string, string>(
+        data.sections.map((s: { key: string; content: string }) => [s.key, s.content])
+      )
+
+      // 收集所有要修改的位置，从后往前写入，避免位置偏移
+      const edits: { from: number; to: number; content: string }[] = []
+      editor.state.doc.forEach((node, offset) => {
+        if (node.type.name !== 'prefixedParagraph') return
+        const key = (node.attrs.prefix as string).replace(/：$/, '')
+        const newContent = resultMap.get(key)
+        if (newContent === undefined) return
+        edits.push({ from: offset + 1, to: offset + node.nodeSize - 1, content: newContent })
       })
-      if (targetPos === -1) return
+      edits.sort((a, b) => b.from - a.from)
 
-      // 清空现病史段落内容
-      const nextNode = editor.state.doc.nodeAt(targetPos)
-      if (nextNode && nextNode.nodeSize > 2) {
-        editor.chain()
-          .deleteRange({ from: targetPos + 1, to: targetPos + nextNode.nodeSize - 1 })
-          .run()
+      for (const edit of edits) {
+        let chain = editor.chain()
+        if (edit.to > edit.from) chain = chain.deleteRange({ from: edit.from, to: edit.to })
+        if (edit.content) chain = chain.insertContentAt(edit.from, edit.content)
+        chain.run()
       }
-
-      // 将光标移到现病史段落起始位置
-      editor.commands.setTextSelection(targetPos + 1)
-
-      // 流式读取并插入
-      const reader = response.body.getReader()
-      const decoder = new TextDecoder()
-      let buffer = ''
-
-      const processLines = (text: string) => {
-        const lines = text.split('\n')
-        for (const line of lines) {
-          if (!line.startsWith('data: ')) continue
-          const data = line.slice(6).trim()
-          if (data === '[DONE]') return
-          try {
-            const parsed = JSON.parse(data)
-            if (typeof parsed.delta === 'string' && parsed.delta) {
-              editor.commands.insertContentAt(editor.state.selection.to, parsed.delta)
-            }
-          } catch { /* ignore malformed chunks */ }
-        }
-      }
-
-      while (true) {
-        const { done, value } = await reader.read()
-        if (done) break
-        buffer += decoder.decode(value, { stream: true })
-        const lastNewline = buffer.lastIndexOf('\n')
-        if (lastNewline !== -1) {
-          processLines(buffer.slice(0, lastNewline + 1))
-          buffer = buffer.slice(lastNewline + 1)
-        }
-      }
-      // 处理末尾残留数据
-      if (buffer.trim()) processLines(buffer)
 
     } catch (err) {
       console.error('AI 生成失败:', err)

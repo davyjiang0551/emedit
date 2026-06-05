@@ -22,6 +22,7 @@ export const PrefixedParagraph = Node.create({
   },
 
   renderHTML({ node, HTMLAttributes }) {
+    const isChiefComplaint = node.attrs.prefix?.replace(/[：:]/g, '').trim() === '主诉'
     return [
       'p',
       mergeAttributes(HTMLAttributes, {
@@ -30,7 +31,49 @@ export const PrefixedParagraph = Node.create({
       }),
       ['span', { class: 'pp-label', contenteditable: 'false' }, node.attrs.prefix],
       ['span', { class: 'pp-body' }, 0],
+      ...(isChiefComplaint ? [] : [
+        ['span', { class: 'pp-ai-btn', contenteditable: 'false', 'data-action': 'ai-generate' }],
+      ]),
     ]
+  },
+
+  addNodeView() {
+    return ({ node, HTMLAttributes, getPos, editor }) => {
+      const isChiefComplaint = node.attrs.prefix?.replace(/[：:]/g, '').trim() === '主诉'
+
+      const dom = document.createElement('p')
+      dom.setAttribute('data-prefix', node.attrs.prefix || '')
+      dom.className = 'prefixed-paragraph'
+
+      const label = document.createElement('span')
+      label.className = 'pp-label'
+      label.contentEditable = 'false'
+      label.textContent = node.attrs.prefix || ''
+
+      // contentDOM: ProseMirror 将在此渲染可编辑内容
+      // wrapper 包裹 body + aiBtn，inline-block 防止换行
+      const wrapper = document.createElement('span')
+      wrapper.style.cssText = 'display: inline; white-space: normal; vertical-align: baseline;'
+
+      const body = document.createElement('span')
+      body.className = 'pp-body'
+      body.style.cssText = 'display: inline; white-space: pre-wrap; word-break: break-word; outline: none;'
+
+      wrapper.appendChild(body)
+
+      if (!isChiefComplaint) {
+        const aiBtn = document.createElement('span')
+        aiBtn.className = 'pp-ai-btn'
+        aiBtn.contentEditable = 'false'
+        aiBtn.setAttribute('data-action', 'ai-generate')
+        wrapper.appendChild(aiBtn)
+      }
+
+      dom.appendChild(label)
+      dom.appendChild(wrapper)
+
+      return { dom, contentDOM: body }
+    }
   },
 
   addProseMirrorPlugins() {

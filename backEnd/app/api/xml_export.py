@@ -120,7 +120,18 @@ def build_raw_xml(tiptap_json: dict, template_id: str, created_at: str) -> str:
 </emEditDocument>"""
 
 
-def build_cda_xml(sections: dict[str, str], doc_id: str, created_at: str, template_id: str = "outpatient") -> str:
+def build_cda_xml(
+    sections: dict[str, str],
+    doc_id: str,
+    created_at: str,
+    template_id: str = "outpatient",
+    patient_name: str = "NA",
+    patient_gender: str = "未知的性别",
+    patient_age: str = "0",
+    encounter_id: str = "NA",
+    department: str = "NA",
+    doctor_name: str = "NA"
+) -> str:
     """将病历内容构建为符合 HL7 CDA 规范的完整 XML 文档（按模板配置顺序）"""
 
     # 获取模板配置
@@ -190,6 +201,22 @@ def build_cda_xml(sections: dict[str, str], doc_id: str, created_at: str, templa
         </section>
       </component>""")
 
+    # 性别映射（GB/T 2261.1）
+    gender_code_map = {
+        "男": ("1", "男性"),
+        "女": ("2", "女性"),
+        "未知的性别": ("0", "未知的性别"),
+    }
+    gender_code, gender_display = gender_code_map.get(patient_gender, ("0", "未知的性别"))
+
+    # 计算出生日期（粗略估算）
+    try:
+        age_num = int(patient_age)
+        birth_year = int(created_at[:4]) - age_num
+        birth_time = f"{birth_year}0101"
+    except (ValueError, IndexError):
+        birth_time = "19000101"
+
     # 完整的 HL7 CDA 文档结构（参照典型门诊病历.xml）
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:mif="urn:hl7-org:v3/mif" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
@@ -206,22 +233,22 @@ def build_cda_xml(sections: dict[str, str], doc_id: str, created_at: str, templa
   <versionNumber/>
   <recordTarget contextControlCode="OP" typeCode="RCT">
     <patientRole classCode="PAT">
-      <id extension="NA" root="2.16.156.10011.1.11"/>
-      <id extension="0" root="2.16.156.10011.1.24"/>
+      <id extension="{encounter_id}" root="2.16.156.10011.1.11"/>
+      <id extension="{patient_age}" root="2.16.156.10011.1.24"/>
       <patient classCode="PSN" determinerCode="INSTANCE">
-        <id extension="NA" root="2.16.156.10011.1.3"/>
-        <name>NA</name>
-        <administrativeGenderCode code="0" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)" displayName="未知的性别"/>
-        <birthTime value="19000101"/>
-        <age unit="岁" value="0"/>
+        <id extension="{patient_name}" root="2.16.156.10011.1.3"/>
+        <name>{patient_name}</name>
+        <administrativeGenderCode code="{gender_code}" codeSystem="2.16.156.10011.2.3.3.4" codeSystemName="生理性别代码表(GB/T 2261.1)" displayName="{gender_display}"/>
+        <birthTime value="{birth_time}"/>
+        <age unit="岁" value="{patient_age}"/>
       </patient>
       <providerOrganization>
         <id root="2.16.156.10011.1.26"/>
-        <name>NA</name>
+        <name>{department}</name>
         <asOrganizationPartOf>
           <wholeOrganization>
-            <id extension="NA" root="2.16.156.10011.1.5"/>
-            <name>NA</name>
+            <id extension="{encounter_id}" root="2.16.156.10011.1.5"/>
+            <name>{department}</name>
           </wholeOrganization>
         </asOrganizationPartOf>
       </providerOrganization>
@@ -230,17 +257,17 @@ def build_cda_xml(sections: dict[str, str], doc_id: str, created_at: str, templa
   <author contextControlCode="OP" typeCode="AUT">
     <time value="{created_at}"/>
     <assignedAuthor classCode="ASSIGNED">
-      <id extension="NA" root="2.16.156.10011.1.7"/>
+      <id extension="{doctor_name}" root="2.16.156.10011.1.7"/>
       <assignedPerson>
-        <name>NA</name>
+        <name>{doctor_name}</name>
       </assignedPerson>
     </assignedAuthor>
   </author>
   <custodian typeCode="CST">
     <assignedCustodian classCode="ASSIGNED">
       <representedCustodianOrganization classCode="ORG" determinerCode="INSTANCE">
-        <id extension="NA" root="2.16.156.10011.1.5"/>
-        <name>NA</name>
+        <id extension="{encounter_id}" root="2.16.156.10011.1.5"/>
+        <name>{department}</name>
       </representedCustodianOrganization>
     </assignedCustodian>
   </custodian>
@@ -248,10 +275,10 @@ def build_cda_xml(sections: dict[str, str], doc_id: str, created_at: str, templa
     <time/>
     <signatureCode/>
     <assignedEntity>
-      <id extension="NA" root="2.16.156.10011.1.4"/>
+      <id extension="{doctor_name}" root="2.16.156.10011.1.4"/>
       <code displayName="责任医生"/>
       <assignedPerson>
-        <name>NA</name>
+        <name>{doctor_name}</name>
       </assignedPerson>
     </assignedEntity>
   </legalAuthenticator>
@@ -284,6 +311,12 @@ class SaveXmlRequest(BaseModel):
     content: dict[str, Any]
     doc_id: str = ""
     template_id: str = "outpatient"
+    patient_name: str = "NA"
+    patient_gender: str = "未知的性别"
+    patient_age: str = "0"
+    encounter_id: str = "NA"
+    department: str = "NA"
+    doctor_name: str = "NA"
 
 
 @router.post("/save")
@@ -296,7 +329,18 @@ async def save_xml(req: SaveXmlRequest):
     os.makedirs(TEST_XML_DIR, exist_ok=True)
 
     # 文件1：HL7 CDA 格式 XML（{template_id}.xml）— 按模板配置顺序生成
-    xml_content = build_cda_xml(sections, doc_id, created_at, template_id)
+    xml_content = build_cda_xml(
+        sections,
+        doc_id,
+        created_at,
+        template_id,
+        req.patient_name,
+        req.patient_gender,
+        req.patient_age,
+        req.encounter_id,
+        req.department,
+        req.doctor_name,
+    )
     cda_path = os.path.join(TEST_XML_DIR, f"{template_id}.xml")
     with open(cda_path, "w", encoding="utf-8") as f:
         f.write(xml_content)
